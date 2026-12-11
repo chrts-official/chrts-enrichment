@@ -85,3 +85,10 @@ class Lyrics(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class YouTubeHtml(unittest.TestCase):
+    def test_short_description(self):
+        from enrich.youtube import _from_html
+        html = 'x "shortDescription":"Lyrics: A\\nMusic: B \\"C\\"","isCrawlable":true'
+        self.assertEqual(_from_html(html), 'Lyrics: A\nMusic: B "C"')

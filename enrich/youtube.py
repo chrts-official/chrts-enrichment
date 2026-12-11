@@ -19,8 +19,17 @@ DESC_JS = """() => {
 }"""
 
 
+SHORT = re.compile(r'"shortDescription":"((?:[^"\\]|\\.)*)"')
+
+
 def _from_html(html):
-    m = PLAYER.search(html)
+    m = SHORT.search(html or "")
+    if m:
+        try:
+            return json.loads(f'"{m.group(1)}"')
+        except json.JSONDecodeError:
+            pass
+    m = PLAYER.search(html or "")
     if not m:
         return None
     try:
@@ -43,8 +52,8 @@ def description(video_id, page=None):
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
         for _ in range(16):
             page.wait_for_timeout(500)
-            text = page.evaluate(DESC_JS)
-            if text is not None:
+            text = _from_html(page.content()) or page.evaluate(DESC_JS)
+            if text:
                 return text
         log.info("  youtube page had no description (title: %s)", page.title())
     except Exception as e:
