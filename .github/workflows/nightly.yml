@@ -1,8 +1,7 @@
-name: Enrichment
+name: Weekly enrichment
 on:
   schedule:
-    - cron: "30 20 * * 0,1,2,3,5,6" # daily, 02:15 Nepal time, after the Spotify tracker
-    - cron: "30 20 * * 4" # weekly full pass, Friday 02:15 Nepal time, right after the new chart
+    - cron: "30 20 * * 4" # weekly, Friday 02:15 Nepal time, right after the new chart is released
   workflow_dispatch:
     inputs:
       weekly:
@@ -13,9 +12,6 @@ on:
         description: Re-read songs that already have data
         type: boolean
         default: false
-  push:
-    branches: [main]
-    paths: ["enrich/**", ".github/workflows/nightly.yml"]
 permissions:
   contents: write
 concurrency: enrichment
@@ -24,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      WEEKLY: ${{ github.event.schedule == '30 20 * * 4' || inputs.weekly == true }}
+      WEEKLY: ${{ github.event_name == 'schedule' || inputs.weekly == true }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
