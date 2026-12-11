@@ -23,3 +23,22 @@ python -m unittest discover -s tests -t .
 ```
 
 `CHRTS_API_BASE_URL` picks the chart source (default: staging API).
+
+## Schedule
+
+- **Daily, 02:15 Nepal time** (after the Spotify tracker): songs new on any chart
+  or never checked, and catalogues of newly seen artists. 75-minute budget.
+- **Weekly, Friday 02:15 Nepal time** (right after the new chart): every known
+  song again (chart history + every charted artist's catalogue), retrying songs
+  and artists that found nothing before. 320-minute budget; whatever is left
+  carries over to the next daily runs.
+
+## Files in `data/`
+
+- `catalog.json`: every song chrts knows (video id → title, artists, current/charted).
+- `artists.json`: every artist seen on a chart.
+- `credits.json`, `lyrics.json`, `spotify_tracks.json`: results per video id.
+- `checked.json`: when each song was last looked up (misses wait for the weekly run).
+- `spotify_artists.csv`: chrts artists the Spotify tracker didn't follow yet, with
+  their Spotify ids. The tracker adds them to its daily run (songs, plays, cities).
+- `city_coordinates.json`: positions for Spotify top cities.

@@ -29,6 +29,18 @@ SEARCH_JS = """() => [...document.querySelectorAll('[data-testid="tracklist-row"
 }).filter(Boolean)"""
 
 
+ARTIST_SEARCH_JS = """() => {
+  const seen = new Set(), out = [];
+  for (const a of document.querySelectorAll('main a[href*="/artist/"]')) {
+    const id = a.getAttribute('href').split('/artist/')[1].split(/[?/]/)[0];
+    const name = (a.getAttribute('title') || a.innerText || '').trim().split('\\n')[0];
+    if (id && name && !seen.has(id)) { seen.add(id); out.push([id, name]); }
+    if (out.length >= 8) break;
+  }
+  return out;
+}"""
+
+
 class Spotify:
     def __enter__(self):
         from playwright.sync_api import sync_playwright
@@ -75,6 +87,21 @@ class Spotify:
                 if title_ok and artist_ok:
                     return tid
             return None
+        return None
+
+    def search_artist(self, name):
+        """Spotify artist id whose name matches exactly (after normalising), or None."""
+        self.page.goto(f"https://open.spotify.com/search/{q(name)}/artists", wait_until="domcontentloaded", timeout=45000)
+        self._dismiss_cookies()
+        wanted = norm(name)
+        for _ in range(20):
+            self.page.wait_for_timeout(500)
+            rows = self.page.evaluate(ARTIST_SEARCH_JS)
+            if rows:
+                for aid, found in rows:
+                    if wanted and norm(found) == wanted:
+                        return aid
+                return None
         return None
 
     def credits(self, track_id):

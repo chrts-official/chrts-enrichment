@@ -1,4 +1,12 @@
-"""Nightly: credits and lyrics for every chart song, plus city positions.
+"""Credits and lyrics for every song chrts knows, new artists for the Spotify
+tracker, and city positions.
+
+Daily run: songs that are new on any chart (or never checked) and new artists.
+Weekly run (--weekly, right after the Friday chart): the whole catalogue again,
+retrying songs and artists that found nothing before.
+Songs go in this order: on a current chart, charted before, rest of the
+artists' catalogues. A time budget stops the run cleanly; the next run picks
+up where it left off.
 
 Order per song (most efficient / most complete first):
   credits: Spotify "View credits" dialog -> YouTube description
@@ -11,8 +19,7 @@ import logging
 import random
 import time
 
-from . import cities, youtube
-from .charts import chart_songs
+from . import artists as artist_lookup, catalog, cities, youtube
 from .common import get_json, load, q, save
 from .credits_text import Credits, parse_description
 from .lyrics_text import lyrics_from_description
@@ -34,29 +41,60 @@ def lrclib(title, artists):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--limit", type=int)
+    ap.add_argument("--weekly", action="store_true", help="full catalogue, retry songs and artists that found nothing")
     ap.add_argument("--refresh", action="store_true", help="re-read songs that already have data")
+    ap.add_argument("--budget", type=float, default=50, help="minutes to spend on songs")
+    ap.add_argument("--limit", type=int)
     ap.add_argument("--skip-cities", action="store_true")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(message)s")
+    began = dt.datetime.now(dt.timezone.utc)
+    deadline = began + dt.timedelta(minutes=args.budget)
 
-    songs = chart_songs()[: args.limit]
+    known = load("catalog.json", {})
+    # Daily: chart history is cheap, catalogues only for artists not walked yet.
+    songs_by_id, chrts_artists = catalog.build(include_catalogues=True, only_new_artists=not args.weekly)
     credits = load("credits.json", {})
     lyrics = load("lyrics.json", {})
     spotify_ids = load("spotify_tracks.json", {})
+    checked = load("checked.json", {})
     today = dt.date.today().isoformat()
-    stats = {"songs": len(songs), "spotify_matched": 0, "credits_spotify": 0, "credits_youtube": 0,
-             "lyrics_youtube": 0, "lyrics_lrclib": 0}
+    week_ago = (dt.date.today() - dt.timedelta(days=7)).isoformat()
+
+    def wanted(vid):
+        if args.refresh:
+            return True
+        complete = vid in credits and vid in lyrics
+        if complete:
+            return False
+        last = checked.get(vid)
+        return last is None or (args.weekly and last <= week_ago)
+
+    order = sorted(songs_by_id, key=lambda v: (not songs_by_id[v].get("current"), not songs_by_id[v].get("charted"), v not in known, v))
+    todo = [v for v in order if wanted(v)][: args.limit]
+    stats = {"catalog_songs": len(songs_by_id), "todo": len(todo), "done": 0, "spotify_matched": 0,
+             "credits_spotify": 0, "credits_youtube": 0, "lyrics_youtube": 0, "lyrics_lrclib": 0,
+             "new_songs": len(set(songs_by_id) - set(known))}
+
+    def flush():
+        save("credits.json", credits)
+        save("lyrics.json", lyrics)
+        save("spotify_tracks.json", spotify_ids)
+        save("checked.json", checked)
 
     with Spotify() as sp:
-        for i, song in enumerate(songs, 1):
-            vid, title, artists = song["videoId"], song["title"], song["artists"]
+        found, missing = artist_lookup.update(sp, chrts_artists, catalog.api, retry_misses=args.weekly, deadline=deadline)
+        stats.update(artists_added_to_tracker=found, artists_not_on_spotify=missing)
+
+        for i, vid in enumerate(todo, 1):
+            if dt.datetime.now(dt.timezone.utc) > deadline:
+                log.info("time budget used, stopping at %d/%d", i - 1, len(todo))
+                break
+            song = songs_by_id[vid]
+            title, artists = song["title"], song["artists"]
             need_credits = args.refresh or vid not in credits
             need_lyrics = args.refresh or vid not in lyrics
-            log.info("[%d/%d] %s - %s", i, len(songs), title, ", ".join(artists))
-            if not (need_credits or need_lyrics):
-                continue
-
+            log.info("[%d/%d] %s - %s", i, len(todo), title, ", ".join(artists))
             got = Credits()
             sources = []
             if need_credits:
@@ -108,24 +146,27 @@ def main(argv=None):
                     lyrics[vid] = {"text": text, "source": source, "checked": today}
                     stats["lyrics_youtube" if source.startswith("YouTube") else "lyrics_lrclib"] += 1
 
+            checked[vid] = today
+            stats["done"] += 1
             if i % 10 == 0:
-                save("credits.json", credits)
-                save("lyrics.json", lyrics)
-                save("spotify_tracks.json", spotify_ids)
+                flush()
 
-    save("credits.json", credits)
-    save("lyrics.json", lyrics)
-    save("spotify_tracks.json", spotify_ids)
+    flush()
 
     if not args.skip_cities:
         total, added = cities.update()
         stats.update(cities_total=total, cities_looked_up=added)
 
-    chart_ids = {s["videoId"] for s in songs}
+    current = {v for v, s in songs_by_id.items() if s.get("current")}
     stats.update(
         date=today,
-        chart_songs_with_credits=len(chart_ids & set(credits)),
-        chart_songs_with_lyrics=len(chart_ids & set(lyrics)),
+        minutes=round((dt.datetime.now(dt.timezone.utc) - began).total_seconds() / 60, 1),
+        chart_songs=len(current),
+        chart_songs_with_credits=len(current & set(credits)),
+        chart_songs_with_lyrics=len(current & set(lyrics)),
+        catalog_with_credits=len(set(songs_by_id) & set(credits)),
+        catalog_with_lyrics=len(set(songs_by_id) & set(lyrics)),
+        catalog_checked=len(set(songs_by_id) & set(checked)),
     )
     save("report.json", stats)
     log.info("%s", stats)
