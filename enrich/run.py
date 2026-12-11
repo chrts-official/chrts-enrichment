@@ -27,6 +27,8 @@ from .lyrics_text import lyrics_from_description
 from .spotify import Spotify, track_id_from_url
 
 log = logging.getLogger("enrich")
+# YouTube often hides descriptions from GitHub's servers; stop asking after this many misses in a row.
+YT_GIVE_UP = 25
 
 
 def lrclib(title, artists):
@@ -91,6 +93,7 @@ def main(argv=None):
         save("spotify_tracks.json", spotify_ids)
         save("checked.json", checked)
 
+    yt_misses = 0
     with Spotify() as sp:
         found, missing = artist_lookup.update(sp, chrts_artists, catalog.api, retry_all=args.weekly, deadline=deadline)
         stats.update(artists_added_to_tracker=found, artists_not_on_spotify=missing)
@@ -128,12 +131,16 @@ def main(argv=None):
                 time.sleep(random.uniform(0.5, 1.2))
 
             desc = None
-            try:
-                desc = youtube.description(vid, sp.page)
-                if desc is None:
-                    log.info("  no youtube description")
-            except Exception as e:
-                log.warning("  youtube failed: %s", e)
+            if yt_misses < YT_GIVE_UP:
+                try:
+                    desc = youtube.description(vid, sp.page)
+                    if desc is None:
+                        log.info("  no youtube description")
+                except Exception as e:
+                    log.warning("  youtube failed: %s", e)
+                yt_misses = 0 if desc else yt_misses + 1
+                if yt_misses == YT_GIVE_UP:
+                    log.info("YouTube served no descriptions %d times in a row; skipping it for this run", YT_GIVE_UP)
 
             if need_credits and desc:
                 yt = parse_description(desc)
