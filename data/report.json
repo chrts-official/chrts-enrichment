@@ -1,13 +1,30 @@
 {
+ "artists_added_to_tracker": 9,
+ "artists_not_on_spotify": [
+  "Deepika Byambu Magar",
+  "FLOCKA UNIK",
+  "KTMWEST",
+  "SACAR aka Lil Buddha",
+  "Swopna Suman",
+  "Young Rden"
+ ],
+ "catalog_checked": 1192,
+ "catalog_songs": 4732,
+ "catalog_with_credits": 633,
+ "catalog_with_lyrics": 166,
+ "chart_songs": 106,
  "chart_songs_with_credits": 88,
  "chart_songs_with_lyrics": 27,
  "cities_looked_up": 0,
  "cities_total": 46,
- "credits_spotify": 0,
- "credits_youtube": 0,
+ "credits_spotify": 537,
+ "credits_youtube": 11,
  "date": "2026-12-11",
- "lyrics_lrclib": 0,
+ "done": 1192,
+ "lyrics_lrclib": 139,
  "lyrics_youtube": 0,
- "songs": 106,
- "spotify_matched": 0
+ "minutes": 320.2,
+ "new_songs": 4732,
+ "spotify_matched": 558,
+ "todo": 4705
 }
