@@ -26,12 +26,16 @@ python -m unittest discover -s tests -t .
 
 ## Schedule
 
-Once a week, **Friday 02:15 Nepal time**, right after the new chart is released:
-new songs and new artists from that chart (plus chart history and every charted
-artist's catalogue) get credits and lyrics, new artists get their Spotify id for
-the tracker, songs and artists that found nothing before are retried, and new
-top cities get positions. 320-minute budget; anything left carries over to the
-next week. Run it by hand from the Actions tab (weekly = full pass).
+Once a week, **Friday 02:15 Nepal time**, right after the new chart is released.
+Every song and artist already looked up is stored in `data/` (`checked.json`,
+`artists.json`, `spotify_artists.json`), so each weekly run only looks up songs
+and artists that are new since the last run: new chart entries and the
+catalogues of newly charted artists. New artists get their Spotify id for the
+tracker; new top cities get positions. Anything that doesn't fit in the
+320-minute budget carries over to the next run.
+
+To retry songs and artists that found nothing before, run the workflow by hand
+from the Actions tab with "retry" ticked.
 
 ## Files in `data/`
 

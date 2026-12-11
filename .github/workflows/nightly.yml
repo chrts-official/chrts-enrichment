@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       weekly:
-        description: Full pass over every song (retry misses)
+        description: Also retry songs and artists that found nothing before
         type: boolean
         default: false
       refresh:
@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      WEEKLY: ${{ github.event_name == 'schedule' || inputs.weekly == true }}
+      WEEKLY: ${{ inputs.weekly == true }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,7 +29,7 @@ jobs:
       - run: python -m unittest discover -s tests -t .
       - name: Enrich
         run: |
-          if [ "$WEEKLY" = "true" ]; then FLAGS="--weekly --budget 320"; else FLAGS="--budget 75"; fi
+          if [ "$WEEKLY" = "true" ]; then FLAGS="--weekly --budget 320"; else FLAGS="--budget 320"; fi
           python -m enrich.run $FLAGS ${{ inputs.refresh && '--refresh' || '' }}
       - name: Commit data
         if: always()
