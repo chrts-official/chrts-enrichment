@@ -1,5 +1,5 @@
 {
- "artists_added_to_tracker": 9,
+ "artists_added_to_tracker": 0,
  "artists_not_on_spotify": [
   "Deepika Byambu Magar",
   "FLOCKA UNIK",
@@ -8,23 +8,23 @@
   "Swopna Suman",
   "Young Rden"
  ],
- "catalog_checked": 1192,
+ "catalog_checked": 4705,
  "catalog_songs": 4732,
- "catalog_with_credits": 633,
- "catalog_with_lyrics": 166,
+ "catalog_with_credits": 2206,
+ "catalog_with_lyrics": 674,
  "chart_songs": 106,
  "chart_songs_with_credits": 88,
  "chart_songs_with_lyrics": 27,
  "cities_looked_up": 0,
  "cities_total": 46,
- "credits_spotify": 537,
- "credits_youtube": 11,
+ "credits_spotify": 1573,
+ "credits_youtube": 0,
  "date": "2026-12-11",
- "done": 1192,
- "lyrics_lrclib": 139,
+ "done": 3513,
+ "lyrics_lrclib": 508,
  "lyrics_youtube": 0,
- "minutes": 320.2,
- "new_songs": 4732,
- "spotify_matched": 558,
- "todo": 4705
+ "minutes": 223.0,
+ "new_songs": 0,
+ "spotify_matched": 1662,
+ "todo": 3513
 }
