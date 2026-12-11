@@ -34,10 +34,10 @@ def lrclib(title, artists):
         try:
             hit = get_json(f"https://lrclib.net/api/get?track_name={q(title)}&artist_name={q(artist)}")
             if hit.get("plainLyrics"):
-                return hit["plainLyrics"].strip()
+                return hit["plainLyrics"].strip(), f"https://lrclib.net/api/get/{hit['id']}" if hit.get("id") else None
         except Exception:
             pass
-    return None
+    return None, None
 
 
 def main(argv=None):
@@ -148,11 +148,12 @@ def main(argv=None):
             if need_lyrics:
                 text = lyrics_from_description(desc) if desc else None
                 source = "YouTube description" if text else None
+                url = f"https://www.youtube.com/watch?v={vid}" if text else None
                 if not text:
-                    text = lrclib(title, artists)
+                    text, url = lrclib(title, artists)
                     source = "LRCLIB" if text else None
                 if text:
-                    lyrics[vid] = {"text": text, "source": source, "checked": today}
+                    lyrics[vid] = {"text": text, "source": source, "url": url, "checked": today}
                     stats["lyrics_youtube" if source.startswith("YouTube") else "lyrics_lrclib"] += 1
 
             checked[vid] = {"date": today, "tries": tries(vid)[0] + 1}
