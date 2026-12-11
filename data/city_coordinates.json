@@ -1,0 +1,186 @@
+{
+ "Bengaluru|IN": {
+  "lat": 12.977,
+  "lon": 77.59
+ },
+ "Berlin|DE": {
+  "lat": 52.517,
+  "lon": 13.395
+ },
+ "Bharatpur|NP": {
+  "lat": 27.681,
+  "lon": 84.43
+ },
+ "Biratnagar|NP": {
+  "lat": 26.462,
+  "lon": 87.282
+ },
+ "Brisbane|AU": {
+  "lat": -27.469,
+  "lon": 153.024
+ },
+ "Butwal|NP": {
+  "lat": 27.7,
+  "lon": 83.466
+ },
+ "Chicago|US": {
+  "lat": 41.876,
+  "lon": -87.624
+ },
+ "Damak|NP": {
+  "lat": 26.665,
+  "lon": 87.701
+ },
+ "Dehradun|IN": {
+  "lat": 30.326,
+  "lon": 78.044
+ },
+ "Delhi|IN": {
+  "lat": 28.633,
+  "lon": 77.22
+ },
+ "Dhangadhi|NP": {
+  "lat": 28.703,
+  "lon": 80.567
+ },
+ "Dubai|AE": {
+  "lat": 25.074,
+  "lon": 55.189
+ },
+ "Frankfurt am Main|DE": {
+  "lat": 50.111,
+  "lon": 8.682
+ },
+ "Gangtok|IN": {
+  "lat": 27.329,
+  "lon": 88.612
+ },
+ "Guwahati|IN": {
+  "lat": 26.181,
+  "lon": 91.754
+ },
+ "Hamburg|DE": {
+  "lat": 53.55,
+  "lon": 10.001
+ },
+ "Houston|US": {
+  "lat": 29.759,
+  "lon": -95.368
+ },
+ "Hyderabad|IN": {
+  "lat": 17.361,
+  "lon": 78.474
+ },
+ "Imphal|IN": {
+  "lat": 24.799,
+  "lon": 93.936
+ },
+ "Istanbul|TR": {
+  "lat": 41.006,
+  "lon": 28.976
+ },
+ "Itahari|NP": {
+  "lat": 26.662,
+  "lon": 87.275
+ },
+ "Jhāpā|NP": {
+  "lat": 26.584,
+  "lon": 87.886
+ },
+ "Karachi|PK": {
+  "lat": 24.855,
+  "lon": 67.021
+ },
+ "Kathmandu|NP": {
+  "lat": 27.708,
+  "lon": 85.321
+ },
+ "Kolkata|IN": {
+  "lat": 22.573,
+  "lon": 88.364
+ },
+ "Kuala Lumpur|MY": {
+  "lat": 3.152,
+  "lon": 101.694
+ },
+ "Leipzig|DE": {
+  "lat": 51.341,
+  "lon": 12.375
+ },
+ "Lima|PE": {
+  "lat": -12.046,
+  "lon": -77.031
+ },
+ "London|GB": {
+  "lat": 51.507,
+  "lon": -0.128
+ },
+ "Los Angeles|US": {
+  "lat": 34.054,
+  "lon": -118.243
+ },
+ "Makassar|ID": {
+  "lat": -5.134,
+  "lon": 119.412
+ },
+ "Malda|IN": {
+  "lat": 25.006,
+  "lon": 88.14
+ },
+ "Melbourne|AU": {
+  "lat": -37.814,
+  "lon": 144.963
+ },
+ "Mumbai|IN": {
+  "lat": 19.055,
+  "lon": 72.869
+ },
+ "Munich|DE": {
+  "lat": 48.137,
+  "lon": 11.575
+ },
+ "Nepalgunj|NP": {
+  "lat": 28.102,
+  "lon": 81.662
+ },
+ "New Delhi|IN": {
+  "lat": 28.614,
+  "lon": 77.209
+ },
+ "New York City|US": {
+  "lat": 40.713,
+  "lon": -74.006
+ },
+ "Nottingham|GB": {
+  "lat": 52.953,
+  "lon": -1.15
+ },
+ "Patan|NP": {
+  "lat": 27.677,
+  "lon": 85.317
+ },
+ "Pokhara|NP": {
+  "lat": 28.21,
+  "lon": 83.991
+ },
+ "Pune|IN": {
+  "lat": 18.521,
+  "lon": 73.855
+ },
+ "Siliguri|IN": {
+  "lat": 26.716,
+  "lon": 88.431
+ },
+ "Singapore|SG": {
+  "lat": 1.357,
+  "lon": 103.819
+ },
+ "Sydney|AU": {
+  "lat": -33.87,
+  "lon": 151.208
+ },
+ "Toronto|CA": {
+  "lat": 43.653,
+  "lon": -79.384
+ }
+}
