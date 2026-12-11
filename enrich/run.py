@@ -82,7 +82,9 @@ def main(argv=None):
 
             desc = None
             try:
-                desc = youtube.description(vid)
+                desc = youtube.description(vid, sp.page)
+                if desc is None:
+                    log.info("  no youtube description")
             except Exception as e:
                 log.warning("  youtube failed: %s", e)
 
