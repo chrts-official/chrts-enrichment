@@ -34,8 +34,9 @@ catalogues of newly charted artists. New artists get their Spotify id for the
 tracker; new top cities get positions. Anything that doesn't fit in the
 320-minute budget carries over to the next run.
 
-To retry songs and artists that found nothing before, run the workflow by hand
-from the Actions tab with "retry" ticked.
+A song or artist that was looked up and found nothing gets one more try on the
+next weekly run, then it is left alone. To retry every miss again, run the
+workflow by hand from the Actions tab with "weekly" ticked.
 
 ## Files in `data/`
 

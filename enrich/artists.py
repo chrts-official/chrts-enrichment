@@ -31,7 +31,7 @@ def tracked():
     return ids, names
 
 
-def update(sp, chrts_artists, api, retry_misses=False, deadline=None):
+def update(sp, chrts_artists, api, retry_all=False, deadline=None):
     """Look up every chrts artist the tracker lacks. Returns (new ids found, still missing)."""
     today = dt.date.today().isoformat()
     state = load("spotify_artists.json", {})
@@ -44,8 +44,10 @@ def update(sp, chrts_artists, api, retry_misses=False, deadline=None):
         if norm(name) in names:
             continue
         old = state.get(slug)
-        if old and (old.get("id") or not retry_misses):
+        if old and old.get("id"):
             continue
+        if old and not retry_all and (old.get("tries", 1) >= 2 or old.get("checked") == today):
+            continue  # a miss gets one more try on a later run
         aid = None
         detail = api(f"/artists/{slug}") or {}
         m = re.search(r"artist/([A-Za-z0-9]{22})", detail.get("spotifyArtistUrl") or "")
@@ -56,7 +58,7 @@ def update(sp, chrts_artists, api, retry_misses=False, deadline=None):
                 aid = sp.search_artist(name)
             except Exception as e:
                 log.warning("  spotify artist search failed for %s: %s", name, e)
-        state[slug] = {"name": name, "id": aid, "checked": today}
+        state[slug] = {"name": name, "id": aid, "checked": today, "tries": (old or {}).get("tries", 1 if old else 0) + 1}
         if aid and aid not in ids:
             found += 1
         log.info("artist %s -> %s", name, aid or "not found")

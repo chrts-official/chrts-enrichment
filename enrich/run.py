@@ -1,9 +1,10 @@
 """Credits and lyrics for every song chrts knows, new artists for the Spotify
 tracker, and city positions.
 
-Daily run: songs that are new on any chart (or never checked) and new artists.
-Weekly run (--weekly, right after the Friday chart): the whole catalogue again,
-retrying songs and artists that found nothing before.
+Weekly run, right after each chart release: songs and artists not in our
+data yet get looked up. A song or artist that was looked up before and found
+nothing gets exactly one more try on the following weekly run, then it is left
+alone (--weekly retries every miss again).
 Songs go in this order: on a current chart, charted before, rest of the
 artists' catalogues. A time budget stops the run cleanly; the next run picks
 up where it left off.
@@ -59,16 +60,24 @@ def main(argv=None):
     spotify_ids = load("spotify_tracks.json", {})
     checked = load("checked.json", {})
     today = dt.date.today().isoformat()
-    week_ago = (dt.date.today() - dt.timedelta(days=7)).isoformat()
+
+    def tries(vid):
+        c = checked.get(vid)
+        if c is None:
+            return 0, None
+        if isinstance(c, str):  # older format: one try on that date
+            return 1, c
+        return c.get("tries", 1), c.get("date")
 
     def wanted(vid):
         if args.refresh:
             return True
-        complete = vid in credits and vid in lyrics
-        if complete:
+        if vid in credits and vid in lyrics:
             return False
-        last = checked.get(vid)
-        return last is None or (args.weekly and last <= week_ago)
+        n, last = tries(vid)
+        if n == 0 or args.weekly:
+            return True
+        return n < 2 and last != today  # one more try on a later run
 
     order = sorted(songs_by_id, key=lambda v: (not songs_by_id[v].get("current"), not songs_by_id[v].get("charted"), v not in known, v))
     todo = [v for v in order if wanted(v)][: args.limit]
@@ -83,7 +92,7 @@ def main(argv=None):
         save("checked.json", checked)
 
     with Spotify() as sp:
-        found, missing = artist_lookup.update(sp, chrts_artists, catalog.api, retry_misses=args.weekly, deadline=deadline)
+        found, missing = artist_lookup.update(sp, chrts_artists, catalog.api, retry_all=args.weekly, deadline=deadline)
         stats.update(artists_added_to_tracker=found, artists_not_on_spotify=missing)
 
         for i, vid in enumerate(todo, 1):
@@ -146,7 +155,7 @@ def main(argv=None):
                     lyrics[vid] = {"text": text, "source": source, "checked": today}
                     stats["lyrics_youtube" if source.startswith("YouTube") else "lyrics_lrclib"] += 1
 
-            checked[vid] = today
+            checked[vid] = {"date": today, "tries": tries(vid)[0] + 1}
             stats["done"] += 1
             if i % 10 == 0:
                 flush()
