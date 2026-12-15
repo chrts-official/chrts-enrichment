@@ -47,3 +47,11 @@ workflow by hand from the Actions tab with "weekly" ticked.
 - `spotify_artists.csv`: chrts artists the Spotify tracker didn't follow yet, with
   their Spotify ids. The tracker adds them to its daily run (songs, plays, cities).
 - `city_coordinates.json`: positions for Spotify top cities.
+- `artist_socials.json` / `artist_socials.csv`: Instagram link for every registered
+  artist (plus TikTok, Facebook and Spotify where found), with where it came from
+  and a confidence: `high` (the artist's own YouTube channel links or Spotify
+  profile, or both agree), `medium`, `low` (seen in their video descriptions
+  only), `check` (YouTube and Spotify disagree). Set `status` to `approved`,
+  `rejected` or `manual` after review and later runs leave that row alone.
+  Built by `python -m enrich.socials` (weekly: new artists only; `--all` re-checks
+  everything not reviewed).
