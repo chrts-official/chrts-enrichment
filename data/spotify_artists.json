@@ -5,14 +5,16 @@
   "name": "Bajra"
  },
  "deepika-byambu-magar": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-17",
   "id": null,
-  "name": "Deepika Byambu Magar"
+  "name": "Deepika Byambu Magar",
+  "tries": 2
  },
  "flocka-unik": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-17",
   "id": null,
-  "name": "FLOCKA UNIK"
+  "name": "FLOCKA UNIK",
+  "tries": 2
  },
  "hukke": {
   "checked": "2026-12-11",
@@ -25,9 +27,10 @@
   "name": "KALU MAN"
  },
  "ktmwest": {
-  "checked": "2026-12-11",
-  "id": null,
-  "name": "KTMWEST"
+  "checked": "2026-12-17",
+  "id": "5wFdihWrR9vQiDMiQpJpEb",
+  "name": "KTMWEST",
+  "tries": 2
  },
  "monkey-temple-nepal": {
   "checked": "2026-12-11",
@@ -40,9 +43,10 @@
   "name": "Rex"
  },
  "sacar-aka-lil-buddha": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-17",
   "id": null,
-  "name": "SACAR aka Lil Buddha"
+  "name": "SACAR aka Lil Buddha",
+  "tries": 2
  },
  "shadow-g-music": {
   "checked": "2026-12-11",
@@ -50,9 +54,10 @@
   "name": "Shadow G"
  },
  "swopna-suman": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-17",
   "id": null,
-  "name": "Swopna Suman"
+  "name": "Swopna Suman",
+  "tries": 2
  },
  "the-dreamcatchers": {
   "checked": "2026-12-11",
@@ -65,9 +70,10 @@
   "name": "Tuki"
  },
  "young-rden": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-17",
   "id": null,
-  "name": "Young Rden"
+  "name": "Young Rden",
+  "tries": 2
  },
  "young-wave": {
   "checked": "2026-12-11",
