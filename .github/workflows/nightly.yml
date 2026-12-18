@@ -31,6 +31,10 @@ jobs:
         run: |
           if [ "$WEEKLY" = "true" ]; then FLAGS="--weekly --budget 320"; else FLAGS="--budget 320"; fi
           python -m enrich.run $FLAGS ${{ inputs.refresh && '--refresh' || '' }}
+      - name: Instagram and other social links for new artists
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python -m enrich.socials
       - name: Commit data
         if: always()
         run: |
