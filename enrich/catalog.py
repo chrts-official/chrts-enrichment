@@ -2,8 +2,9 @@
 
 - Chart history: every overall Top 100 and genre Top 10, walking back week
   by week (`hot-entries?week=`), the same way the site builds chart history.
-- Artist catalogues: every song of every artist seen on any chart
-  (`/artists/<slug>/songs`).
+- Artist catalogues: every song of every artist seen on any chart, plus
+  every registered artist from `/artists` (charted or not), via
+  `/artists/<slug>/songs`.
 
 The API allows about 100 requests a minute, so calls are paced and a 429
 waits for Retry-After.
@@ -66,6 +67,20 @@ def chart_history(genre=None, limit=100):
         week = (dt.datetime.fromisoformat(start.replace("Z", "+00:00")) - dt.timedelta(days=1)).date().isoformat()
 
 
+def registered_artists():
+    """Every artist registered in chrts, charted or not. An API without the
+    public list (production before the server is promoted) gives none."""
+    page_no = 1
+    while True:
+        page = api(f"/artists?limit=100&page={page_no}")
+        if not page:
+            return
+        yield from page.get("results", [])
+        if page_no >= (page.get("totalPages") or 1):
+            return
+        page_no += 1
+
+
 def build(include_catalogues=True, only_new_artists=False):
     """Update data/catalog.json (songs by video id) and data/artists.json.
 
@@ -91,6 +106,10 @@ def build(include_catalogues=True, only_new_artists=False):
                 for a in song.get("artists") or []:
                     if a.get("slug") and a["slug"] not in artists:
                         artists[a["slug"]] = {"name": a.get("name", ""), "firstSeen": today}
+
+    for artist in registered_artists():
+        if artist.get("slug") and artist["slug"] not in artists:
+            artists[artist["slug"]] = {"name": artist.get("name", ""), "firstSeen": today}
 
     if include_catalogues:
         for slug, artist in list(artists.items()):
