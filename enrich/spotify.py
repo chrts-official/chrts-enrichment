@@ -24,8 +24,10 @@ DIALOG_JS = """() => {
 
 SEARCH_JS = """() => [...document.querySelectorAll('[data-testid="tracklist-row"]')].slice(0, 8).map(row => {
   const a = row.querySelector('a[href*="/track/"]');
-  const artists = [...row.querySelectorAll('a[href*="/artist/"]')].map(x => x.innerText.trim());
-  return a ? [a.getAttribute('href').split('/track/')[1].split('?')[0], a.innerText.trim(), artists] : null;
+  const links = [...row.querySelectorAll('a[href*="/artist/"]')];
+  const artists = links.map(x => x.innerText.trim());
+  const ids = links.map(x => x.getAttribute('href').split('/artist/')[1].split(/[?/]/)[0]);
+  return a ? [a.getAttribute('href').split('/track/')[1].split('?')[0], a.innerText.trim(), artists, ids] : null;
 }).filter(Boolean)"""
 
 
@@ -67,9 +69,17 @@ class Spotify:
             except Exception:
                 pass
 
-    def search_track(self, title, artists):
-        """Best track id for title + one of the artists, or None."""
-        query = f"{title} {artists[0] if artists else ''}".strip()
+    def search_track(self, title, artists, artist_ids=(), query_artist=None):
+        """Best track id for title + one of the artists, or None.
+
+        artist_ids: Spotify ids of the song's artists, where known; a row by
+        one of them matches even when Spotify spells the name differently
+        ("Sacar" for chrts' "SACAR aka Lil Buddha"). query_artist: the name
+        to search with, Spotify's own spelling when known.
+        """
+        first = query_artist or (artists[0] if artists else "")
+        query = f"{title} {first}".strip()
+        wanted_ids = set(artist_ids)
         self.page.goto(f"https://open.spotify.com/search/{q(query)}/tracks", wait_until="domcontentloaded", timeout=45000)
         self._dismiss_cookies()
         wanted_title, wanted_artists = norm(title), {norm(a) for a in artists}
@@ -78,12 +88,12 @@ class Spotify:
             rows = self.page.evaluate(SEARCH_JS)
             if not rows:
                 continue
-            for tid, name, row_artists in rows:
+            for tid, name, row_artists, row_ids in rows:
                 t = norm(name)
                 if not t or not wanted_title:
                     continue
                 title_ok = t == wanted_title or t.startswith(wanted_title) or wanted_title.startswith(t)
-                artist_ok = bool(wanted_artists & {norm(a) for a in row_artists})
+                artist_ok = bool(wanted_artists & {norm(a) for a in row_artists}) or bool(wanted_ids & set(row_ids))
                 if title_ok and artist_ok:
                     return tid
             return None
@@ -102,6 +112,19 @@ class Spotify:
                     if wanted and norm(found) == wanted:
                         return aid
                 return None
+        return None
+
+    def artist_name(self, artist_id):
+        """The name on a Spotify artist page, or None."""
+        self.page.goto(f"https://open.spotify.com/artist/{artist_id}", wait_until="domcontentloaded", timeout=45000)
+        self._dismiss_cookies()
+        for _ in range(20):
+            self.page.wait_for_timeout(500)
+            h1 = self.page.locator("main h1").first
+            if h1.count():
+                text = h1.inner_text().strip()
+                if text:
+                    return text
         return None
 
     def credits(self, track_id):
