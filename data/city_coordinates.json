@@ -3,6 +3,14 @@
   "lat": 24.454,
   "lon": 54.377
  },
+ "Allentown|US": {
+  "lat": 40.602,
+  "lon": -75.472
+ },
+ "Atlanta|US": {
+  "lat": 33.754,
+  "lon": -84.39
+ },
  "Bandung|ID": {
   "lat": -6.922,
   "lon": 107.607
@@ -38,6 +46,10 @@
  "Chicago|US": {
   "lat": 41.876,
   "lon": -87.624
+ },
+ "Dallas|US": {
+  "lat": 32.776,
+  "lon": -96.797
  },
  "Damak|NP": {
   "lat": 26.665,
@@ -103,6 +115,10 @@
   "lat": -6.175,
   "lon": 106.827
  },
+ "Janakpur Dham|NP": {
+  "lat": 26.734,
+  "lon": 85.937
+ },
  "Jhāpā|NP": {
   "lat": 26.584,
   "lon": 87.886
@@ -147,13 +163,25 @@
   "lat": -5.134,
   "lon": 119.412
  },
+ "Malancha|IN": {
+  "lat": 25.361,
+  "lon": 88.603
+ },
  "Malda|IN": {
   "lat": 25.006,
   "lon": 88.14
  },
+ "Manchester|GB": {
+  "lat": 53.442,
+  "lon": -2.232
+ },
  "Melbourne|AU": {
   "lat": -37.814,
   "lon": 144.963
+ },
+ "Miami|US": {
+  "lat": 25.774,
+  "lon": -80.194
  },
  "Mumbai|IN": {
   "lat": 19.055,
@@ -190,6 +218,14 @@
  "Patan|NP": {
   "lat": 27.677,
   "lon": 85.317
+ },
+ "Perth|AU": {
+  "lat": -31.956,
+  "lon": 115.861
+ },
+ "Phoenix|US": {
+  "lat": 33.448,
+  "lon": -112.074
  },
  "Pokhara|NP": {
   "lat": 28.21,
@@ -234,6 +270,10 @@
  "Toronto|CA": {
   "lat": 43.653,
   "lon": -79.384
+ },
+ "Washington|US": {
+  "lat": 38.895,
+  "lon": -77.036
  },
  "West Jakarta|ID": {
   "lat": -6.162,

@@ -1,4 +1,16 @@
 {
+ "8848": {
+  "checked": "2026-12-22",
+  "id": "6auYZ0f2B3MIBTly2n4rfF",
+  "name": "8848",
+  "tries": 1
+ },
+ "aman": {
+  "checked": "2026-12-22",
+  "id": null,
+  "name": "Aman",
+  "tries": 1
+ },
  "bajra": {
   "checked": "2026-12-11",
   "id": "6hxIBrKWJ9rdPMBZWnmTbU",
@@ -21,6 +33,18 @@
   "id": "1TMJzkkok0XC2yDCx5mles",
   "name": "Hukke"
  },
+ "iamgolay": {
+  "checked": "2026-12-22",
+  "id": "7sa1gKBJVfgxusxy041sOP",
+  "name": "IAMGOLAY",
+  "tries": 1
+ },
+ "kalodin": {
+  "checked": "2026-12-22",
+  "id": null,
+  "name": "kalodin",
+  "tries": 1
+ },
  "kalu-man": {
   "checked": "2026-12-11",
   "id": "0JxOZBo33pNpB9e7ZED3Vc",
@@ -32,10 +56,22 @@
   "name": "KTMWEST",
   "tries": 2
  },
+ "milano": {
+  "checked": "2026-12-22",
+  "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+  "name": "Milano",
+  "tries": 1
+ },
  "monkey-temple-nepal": {
   "checked": "2026-12-11",
   "id": "74oGJysI0xRTm958Av59mw",
   "name": "Monkey Temple Nepal"
+ },
+ "nasty-aka-donjean": {
+  "checked": "2026-12-22",
+  "id": null,
+  "name": "Nasty aka Donjean",
+  "tries": 1
  },
  "rex": {
   "checked": "2026-12-11",
@@ -53,6 +89,12 @@
   "id": "65sAEw1TB66aodBVgAhx1p",
   "name": "Shadow G"
  },
+ "shuprim-magar": {
+  "checked": "2026-12-22",
+  "id": null,
+  "name": "Shuprim Magar",
+  "tries": 1
+ },
  "swopna-suman": {
   "checked": "2026-12-17",
   "id": null,
@@ -69,6 +111,12 @@
   "id": "1Y5vJqABeI6QI6R95EDV6o",
   "name": "Tuki"
  },
+ "yatri": {
+  "checked": "2026-12-22",
+  "id": "3jPM0Vn9ETRIPgptqDKXOc",
+  "name": "Yatri",
+  "tries": 1
+ },
  "young-rden": {
   "checked": "2026-12-17",
   "id": null,
@@ -79,5 +127,11 @@
   "checked": "2026-12-11",
   "id": "6zQyrNV9EX9quX1MEso6uG",
   "name": "Young Wave"
+ },
+ "yung-deman": {
+  "checked": "2026-12-22",
+  "id": null,
+  "name": "Yung Deman",
+  "tries": 1
  }
 }

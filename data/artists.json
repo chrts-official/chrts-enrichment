@@ -4,10 +4,30 @@
   "name": "10HAA",
   "walked": "2026-12-11"
  },
+ "1974-ad": {
+  "firstSeen": "2026-12-22",
+  "name": "1974 AD",
+  "walked": "2026-12-22"
+ },
+ "8848": {
+  "firstSeen": "2026-12-22",
+  "name": "8848",
+  "walked": "2026-12-22"
+ },
+ "akash-khadka": {
+  "firstSeen": "2026-12-22",
+  "name": "Akash Khadka",
+  "walked": "2026-12-22"
+ },
  "albatross": {
   "firstSeen": "2026-12-11",
   "name": "Albatross",
   "walked": "2026-12-11"
+ },
+ "aman": {
+  "firstSeen": "2026-12-22",
+  "name": "Aman",
+  "walked": "2026-12-22"
  },
  "amg-ebk": {
   "firstSeen": "2026-12-11",
@@ -19,35 +39,80 @@
   "name": "Amit Jung",
   "walked": "2026-12-11"
  },
+ "amit-thapa": {
+  "firstSeen": "2026-12-22",
+  "name": "Amit Thapa",
+  "walked": "2026-12-22"
+ },
+ "anju-panta": {
+  "firstSeen": "2026-12-22",
+  "name": "Anju Panta",
+  "walked": "2026-12-22"
+ },
+ "ankita-pun": {
+  "firstSeen": "2026-12-22",
+  "name": "Ankita Pun",
+  "walked": "2026-12-22"
+ },
  "apurva-tamang": {
   "firstSeen": "2026-12-11",
   "name": "Apurva Tamang",
   "walked": "2026-12-11"
+ },
+ "arthur-gunn": {
+  "firstSeen": "2026-12-22",
+  "name": "Arthur Gunn",
+  "walked": "2026-12-22"
  },
  "aryan-magar": {
   "firstSeen": "2026-12-11",
   "name": "Aryan Magar",
   "walked": "2026-12-11"
  },
+ "astha-tamang": {
+  "firstSeen": "2026-12-22",
+  "name": "Astha Tamang",
+  "walked": "2026-12-22"
+ },
  "ayg": {
   "firstSeen": "2026-12-11",
   "name": "AYG",
   "walked": "2026-12-11"
+ },
+ "ayush-gauchan": {
+  "firstSeen": "2026-12-22",
+  "name": "Ayush Gauchan",
+  "walked": "2026-12-22"
  },
  "badal-thapa": {
   "firstSeen": "2026-12-11",
   "name": "Badal Thapa",
   "walked": "2026-12-11"
  },
+ "badri-pangeni": {
+  "firstSeen": "2026-12-22",
+  "name": "Badri Pangeni",
+  "walked": "2026-12-22"
+ },
  "bajra": {
   "firstSeen": "2026-12-11",
   "name": "Bajra",
   "walked": "2026-12-11"
  },
+ "balen": {
+  "firstSeen": "2026-12-22",
+  "name": "Balen",
+  "walked": "2026-12-22"
+ },
  "bancharay": {
   "firstSeen": "2026-12-11",
   "name": "Bancharay",
   "walked": "2026-12-11"
+ },
+ "bartika-eam-rai": {
+  "firstSeen": "2026-12-22",
+  "name": "Bartika Eam Rai",
+  "walked": "2026-12-22"
  },
  "bekcha": {
   "firstSeen": "2026-12-11",
@@ -94,6 +159,11 @@
   "name": "Bluesss",
   "walked": "2026-12-11"
  },
+ "bmol-magar": {
+  "firstSeen": "2026-12-22",
+  "name": "B'mol Magar",
+  "walked": "2026-12-22"
+ },
  "brisky": {
   "firstSeen": "2026-12-11",
   "name": "Brisky",
@@ -114,6 +184,11 @@
   "name": "Chirag Khadka (5:55)",
   "walked": "2026-12-11"
  },
+ "chowk-ko-kta-haru": {
+  "firstSeen": "2026-12-22",
+  "name": "Chowk Ko Kta Haru",
+  "walked": "2026-12-22"
+ },
  "chumbak": {
   "firstSeen": "2026-12-11",
   "name": "Chumbak",
@@ -133,6 +208,11 @@
   "firstSeen": "2026-12-11",
   "name": "Cobweb",
   "walked": "2026-12-11"
+ },
+ "cp-king": {
+  "firstSeen": "2026-12-22",
+  "name": "CP King",
+  "walked": "2026-12-22"
  },
  "deepika-byambu-magar": {
   "firstSeen": "2026-12-11",
@@ -158,6 +238,11 @@
   "firstSeen": "2026-12-11",
   "name": "DJ Bishow",
   "walked": "2026-12-11"
+ },
+ "dong": {
+  "firstSeen": "2026-12-22",
+  "name": "Dong",
+  "walked": "2026-12-22"
  },
  "ease-is-easy": {
   "firstSeen": "2026-12-11",
@@ -194,6 +279,11 @@
   "name": "Hukke",
   "walked": "2026-12-11"
  },
+ "iamgolay": {
+  "firstSeen": "2026-12-22",
+  "name": "IAMGOLAY",
+  "walked": "2026-12-22"
+ },
  "itish": {
   "firstSeen": "2026-12-11",
   "name": "ITISH",
@@ -203,6 +293,11 @@
   "firstSeen": "2026-12-11",
   "name": "Jamesy",
   "walked": "2026-12-11"
+ },
+ "jhuma-limbu": {
+  "firstSeen": "2026-12-22",
+  "name": "Jhuma Limbu",
+  "walked": "2026-12-22"
  },
  "john-rai": {
   "firstSeen": "2026-12-11",
@@ -214,15 +309,45 @@
   "name": "JOJO RAKA",
   "walked": "2026-12-11"
  },
+ "jotma": {
+  "firstSeen": "2026-12-22",
+  "name": "Jotma",
+  "walked": "2026-12-22"
+ },
+ "kaaji": {
+  "firstSeen": "2026-12-22",
+  "name": "KAAJI",
+  "walked": "2026-12-22"
+ },
+ "kali-prasad-baskota": {
+  "firstSeen": "2026-12-22",
+  "name": "Kali Prasad Baskota",
+  "walked": "2026-12-22"
+ },
+ "kalodin": {
+  "firstSeen": "2026-12-22",
+  "name": "kalodin",
+  "walked": "2026-12-22"
+ },
  "kalu-man": {
   "firstSeen": "2026-12-11",
   "name": "KALU MAN",
   "walked": "2026-12-11"
  },
+ "kamal-k-chhetri": {
+  "firstSeen": "2026-12-22",
+  "name": "Kamal k. Chhetri",
+  "walked": "2026-12-22"
+ },
  "kamal-khatri": {
   "firstSeen": "2026-12-11",
   "name": " Kamal Khatri",
   "walked": "2026-12-11"
+ },
+ "karan-bhatta": {
+  "firstSeen": "2026-12-22",
+  "name": "Karan Bhatta",
+  "walked": "2026-12-22"
  },
  "karan-pariyar": {
   "firstSeen": "2026-12-11",
@@ -244,6 +369,11 @@
   "name": "Kavi G",
   "walked": "2026-12-11"
  },
+ "kelsang-shrestha": {
+  "firstSeen": "2026-12-22",
+  "name": "Kelsang Shrestha",
+  "walked": "2026-12-22"
+ },
  "khem-century": {
   "firstSeen": "2026-12-11",
   "name": "Khem Century",
@@ -264,6 +394,11 @@
   "name": "Laure",
   "walked": "2026-12-11"
  },
+ "lil-norzza": {
+  "firstSeen": "2026-12-22",
+  "name": "Lil Norzza",
+  "walked": "2026-12-22"
+ },
  "lil-thug": {
   "firstSeen": "2026-12-11",
   "name": "Lil Thug",
@@ -274,10 +409,40 @@
   "name": "Lil Jhola",
   "walked": "2026-12-11"
  },
+ "lomous-ghising": {
+  "firstSeen": "2026-12-22",
+  "name": "Lomous Ghising",
+  "walked": "2026-12-22"
+ },
+ "mahesh-kafle": {
+  "firstSeen": "2026-12-22",
+  "name": "Mahesh Kafle",
+  "walked": "2026-12-22"
+ },
+ "manas-ghale": {
+  "firstSeen": "2026-12-22",
+  "name": "Manas Ghale",
+  "walked": "2026-12-22"
+ },
+ "mc-flo": {
+  "firstSeen": "2026-12-22",
+  "name": "Mc Flo",
+  "walked": "2026-12-22"
+ },
  "melina-rai": {
   "firstSeen": "2026-12-11",
   "name": "Melina Rai",
   "walked": "2026-12-11"
+ },
+ "milano": {
+  "firstSeen": "2026-12-22",
+  "name": "Milano",
+  "walked": "2026-12-22"
+ },
+ "mokshya-man": {
+  "firstSeen": "2026-12-22",
+  "name": "MOKSHYA MAN",
+  "walked": "2026-12-22"
  },
  "monkey-temple-nepal": {
   "firstSeen": "2026-12-11",
@@ -289,10 +454,20 @@
   "name": "Mr. D",
   "walked": "2026-12-11"
  },
+ "nabin-k-bhattarai": {
+  "firstSeen": "2026-12-22",
+  "name": "Nabin K Bhattarai",
+  "walked": "2026-12-22"
+ },
  "naresh-mc": {
   "firstSeen": "2026-12-11",
   "name": "Naresh MC",
   "walked": "2026-12-11"
+ },
+ "nasty-aka-donjean": {
+  "firstSeen": "2026-12-22",
+  "name": "Nasty aka Donjean",
+  "walked": "2026-12-22"
  },
  "nati": {
   "firstSeen": "2026-12-11",
@@ -319,6 +494,11 @@
   "name": "Nepathya",
   "walked": "2026-12-11"
  },
+ "nishant-doarj": {
+  "firstSeen": "2026-12-22",
+  "name": "Nishant Doarj",
+  "walked": "2026-12-22"
+ },
  "njay": {
   "firstSeen": "2026-12-11",
   "name": "Njay",
@@ -329,10 +509,25 @@
   "name": "Oasis Thapa",
   "walked": "2026-12-11"
  },
+ "omg-spark": {
+  "firstSeen": "2026-12-22",
+  "name": "OMG SPARK",
+  "walked": "2026-12-22"
+ },
  "paschimey": {
   "firstSeen": "2026-12-11",
   "name": "Paschimey",
   "walked": "2026-12-11"
+ },
+ "pashupati-sharma": {
+  "firstSeen": "2026-12-22",
+  "name": "Pashupati Sharma",
+  "walked": "2026-12-22"
+ },
+ "phosphenes": {
+  "firstSeen": "2026-12-22",
+  "name": "Phosphenes",
+  "walked": "2026-12-22"
  },
  "prabesh-kumar-shrestha": {
   "firstSeen": "2026-12-11",
@@ -344,6 +539,26 @@
   "name": "Prabhat Bishwa Karma",
   "walked": "2026-12-11"
  },
+ "prajina": {
+  "firstSeen": "2026-12-22",
+  "name": "Prajina",
+  "walked": "2026-12-22"
+ },
+ "prakash-dutraj": {
+  "firstSeen": "2026-12-22",
+  "name": "Prakash Dutraj",
+  "walked": "2026-12-22"
+ },
+ "prakash-saput": {
+  "firstSeen": "2026-12-22",
+  "name": "Prakash Saput",
+  "walked": "2026-12-22"
+ },
+ "pramod-kharel": {
+  "firstSeen": "2026-12-22",
+  "name": "Pramod Kharel",
+  "walked": "2026-12-22"
+ },
  "prateek-khadka": {
   "firstSeen": "2026-12-11",
   "name": "Prateek Khadka",
@@ -354,10 +569,30 @@
   "name": "Preezol Nepali",
   "walked": "2026-12-11"
  },
+ "proskii": {
+  "firstSeen": "2026-12-22",
+  "name": "Proskii",
+  "walked": "2026-12-22"
+ },
  "purna-rai": {
   "firstSeen": "2026-12-11",
   "name": "Purna Rai",
   "walked": "2026-12-11"
+ },
+ "purple": {
+  "firstSeen": "2026-12-22",
+  "name": "Purple",
+  "walked": "2026-12-22"
+ },
+ "rachana-dahal": {
+  "firstSeen": "2026-12-22",
+  "name": "Rachana Dahal",
+  "walked": "2026-12-22"
+ },
+ "rajesh-payal-rai": {
+  "firstSeen": "2026-12-22",
+  "name": "Rajesh Payal Rai",
+  "walked": "2026-12-22"
  },
  "ratan-devkota": {
   "firstSeen": "2026-12-11",
@@ -384,15 +619,30 @@
   "name": "Rijan Dangi",
   "walked": "2026-12-11"
  },
+ "rockheads": {
+  "firstSeen": "2026-12-22",
+  "name": "Rockheads",
+  "walked": "2026-12-22"
+ },
  "rohit-john-chettri": {
   "firstSeen": "2026-12-11",
   "name": "Rohit John Chettri",
   "walked": "2026-12-11"
  },
+ "rze": {
+  "firstSeen": "2026-12-22",
+  "name": "RZE",
+  "walked": "2026-12-22"
+ },
  "sabdakar": {
   "firstSeen": "2026-12-11",
   "name": "Sabdakar",
   "walked": "2026-12-11"
+ },
+ "sabin-rai-the-pharaoh": {
+  "firstSeen": "2026-12-22",
+  "name": "Sabin Rai & The Pharaoh",
+  "walked": "2026-12-22"
  },
  "sacar-aka-lil-buddha": {
   "firstSeen": "2026-12-11",
@@ -409,10 +659,30 @@
   "name": "Samir Shrestha",
   "walked": "2026-12-11"
  },
+ "sarika-kc": {
+  "firstSeen": "2026-12-22",
+  "name": "Sarika KC",
+  "walked": "2026-12-22"
+ },
  "sarvanash": {
   "firstSeen": "2026-12-11",
   "name": "Sarvanash",
   "walked": "2026-12-11"
+ },
+ "satish": {
+  "firstSeen": "2026-12-22",
+  "name": "Satish",
+  "walked": "2026-12-22"
+ },
+ "saturn": {
+  "firstSeen": "2026-12-22",
+  "name": "saturn",
+  "walked": "2026-12-22"
+ },
+ "saugat-hamal": {
+  "firstSeen": "2026-12-22",
+  "name": "Saugat Hamal",
+  "walked": "2026-12-22"
  },
  "scaration": {
   "firstSeen": "2026-12-11",
@@ -423,6 +693,11 @@
   "firstSeen": "2026-12-11",
   "name": "Shadow G",
   "walked": "2026-12-11"
+ },
+ "shailu-rai": {
+  "firstSeen": "2026-12-22",
+  "name": "Shailu Rai",
+  "walked": "2026-12-22"
  },
  "shanti-shree-pariyar": {
   "firstSeen": "2026-12-11",
@@ -444,10 +719,35 @@
   "name": "ShreeGo",
   "walked": "2026-12-11"
  },
+ "shuprim-magar": {
+  "firstSeen": "2026-12-22",
+  "name": "Shuprim Magar",
+  "walked": "2026-12-22"
+ },
+ "skinnboness": {
+  "firstSeen": "2026-12-22",
+  "name": "SKINNBONESS",
+  "walked": "2026-12-22"
+ },
+ "snzvgrg": {
+  "firstSeen": "2026-12-22",
+  "name": "snzvgrg",
+  "walked": "2026-12-22"
+ },
  "st-man": {
   "firstSeen": "2026-12-11",
   "name": "ST MAN",
   "walked": "2026-12-11"
+ },
+ "sugam-rai": {
+  "firstSeen": "2026-12-22",
+  "name": "Sugam Rai",
+  "walked": "2026-12-22"
+ },
+ "sujan-chapagain": {
+  "firstSeen": "2026-12-22",
+  "name": "Sujan Chapagain",
+  "walked": "2026-12-22"
  },
  "sushant-ghimire": {
   "firstSeen": "2026-12-11",
@@ -458,6 +758,11 @@
   "firstSeen": "2026-12-11",
   "name": "Sushant KC",
   "walked": "2026-12-11"
+ },
+ "suvam-gurung": {
+  "firstSeen": "2026-12-22",
+  "name": "Suvam Gurung",
+  "walked": "2026-12-22"
  },
  "swar": {
   "firstSeen": "2026-12-11",
@@ -473,6 +778,11 @@
   "firstSeen": "2026-12-11",
   "name": "TAIRAY",
   "walked": "2026-12-11"
+ },
+ "tanka-budathoki": {
+  "firstSeen": "2026-12-22",
+  "name": "Tanka Budathoki",
+  "walked": "2026-12-22"
  },
  "the-axe": {
   "firstSeen": "2026-12-11",
@@ -499,6 +809,11 @@
   "name": "The Firantee",
   "walked": "2026-12-11"
  },
+ "the-hulaki": {
+  "firstSeen": "2026-12-22",
+  "name": "The Hulaki",
+  "walked": "2026-12-22"
+ },
  "the-unsaid": {
   "firstSeen": "2026-12-11",
   "name": "The Unsaid",
@@ -508,6 +823,11 @@
   "firstSeen": "2026-12-11",
   "name": "Topi",
   "walked": "2026-12-11"
+ },
+ "tribal-rain": {
+  "firstSeen": "2026-12-22",
+  "name": "Tribal Rain",
+  "walked": "2026-12-22"
  },
  "trishala-gurung": {
   "firstSeen": "2026-12-11",
@@ -539,10 +859,20 @@
   "name": "Uniq Poet",
   "walked": "2026-12-11"
  },
+ "vazra": {
+  "firstSeen": "2026-12-22",
+  "name": "VaZra",
+  "walked": "2026-12-22"
+ },
  "vek": {
   "firstSeen": "2026-12-11",
   "name": "Vek",
   "walked": "2026-12-11"
+ },
+ "viber-saimon": {
+  "firstSeen": "2026-12-22",
+  "name": "Viber Saimon",
+  "walked": "2026-12-22"
  },
  "vibyn": {
   "firstSeen": "2026-12-11",
@@ -594,6 +924,21 @@
   "name": "YABI THE G.O.A.T",
   "walked": "2026-12-11"
  },
+ "yama-buddha": {
+  "firstSeen": "2026-12-22",
+  "name": "Yama Buddha",
+  "walked": "2026-12-22"
+ },
+ "yash-kumar": {
+  "firstSeen": "2026-12-22",
+  "name": "Yash Kumar",
+  "walked": "2026-12-22"
+ },
+ "yatri": {
+  "firstSeen": "2026-12-22",
+  "name": "Yatri",
+  "walked": "2026-12-22"
+ },
  "yodda": {
   "firstSeen": "2026-12-11",
   "name": "Yodda",
@@ -623,5 +968,10 @@
   "firstSeen": "2026-12-11",
   "name": "YUNG 22",
   "walked": "2026-12-11"
+ },
+ "yung-deman": {
+  "firstSeen": "2026-12-22",
+  "name": "Yung Deman",
+  "walked": "2026-12-22"
  }
 }

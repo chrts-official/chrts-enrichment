@@ -79,10 +79,36 @@
    "Spotify"
   ]
  },
+ "-D9EzkmEdW0": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "-D_zu-edigE": {
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "-G71nPQfB-w": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Swikrit Dahal (lyrics, music)",
+   "Bedant Dhakal (lyrics, music)",
+   "Prashant Parajuli (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -111,6 +137,17 @@
   "songwriting": [
    "Jyoti Shrestha (lyrics, music)",
    "Bibek Lama (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "-L2gaxK3YlE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Anup Kunwar (music)",
+   "Karunakar Bhatta (lyrics, music)",
+   "Suman Tamang (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -207,6 +244,16 @@
    "Spotify"
   ]
  },
+ "-eSj6Y_jdr8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Ayush Gauchan (music)",
+   "Adhar Sherchan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "-fBoYrEwgDU": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -277,6 +324,15 @@
    "Spotify"
   ]
  },
+ "-pGoSg5hbOU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "-wfeXka6dCc": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -310,6 +366,15 @@
   "production": [
    "Foeseal",
    "Aasis Beats"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "0-pmqppRMc0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -388,10 +453,29 @@
    "Spotify"
   ]
  },
+ "08yWRNAcw8U": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "08yx3fUG6LU": {
   "checked": "2026-12-11",
   "songwriting": [
    "Amrit Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "09Ry6MCpFb4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (music)",
+   "Anup Kunwar (music)"
   ],
   "sources": [
    "Spotify"
@@ -458,6 +542,16 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Bidesh Karki (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "0LAudPduaYM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mausam Bhattarai (music)",
+   "Bishesh Bhattarai (music)"
   ],
   "sources": [
    "Spotify"
@@ -549,6 +643,28 @@
   ],
   "songwriting": [
    "Sushant Ghimire (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "0gQi1Ir2udg": {
+  "checked": "2026-12-22",
+  "production": [
+   "satish (arranger)",
+   "Nikesh Karki"
+  ],
+  "songwriting": [
+   "Satish Ghalan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "0gtY-Z_fA8A": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Adrian Pradhan (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -674,6 +790,30 @@
    "Spotify"
   ]
  },
+ "12SNGtPHWN8": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saugat Hamal (master)"
+  ],
+  "production": [
+   "Saugat Hamal"
+  ],
+  "songwriting": [
+   "Saugat Hamal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "13jNoqQWBTc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "14Jbo_xvO1o": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -749,11 +889,33 @@
    "Spotify"
   ]
  },
+ "19Udt09MFLc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kshitiz Shrestha (music)",
+   "Mahesh Dong (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "1BsNw7LAcuw": {
   "checked": "2026-12-11",
   "songwriting": [
    "Niranjan Pokhrel (music)",
    "Saugat Regmi (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "1E6m6rW_GPU": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -766,6 +928,31 @@
   ],
   "production": [
    "Ragyan Shrestha"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "1Fofi_g4KMI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Trap Nepal (music)",
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "1GprfhnNsGA": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -828,6 +1015,15 @@
    "Spotify"
   ]
  },
+ "1PrRJH4acBI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sanjay Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "1R3q507dzdY": {
   "checked": "2026-12-11",
   "engineering": [
@@ -863,6 +1059,16 @@
    "Spotify"
   ]
  },
+ "1U2U68iuj6M": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Suyesh Bhattarai (music)",
+   "Nabin K Bhattarai (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "1UKwr_XcPEQ": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -881,10 +1087,33 @@
    "Spotify"
   ]
  },
+ "1VIMKbr1R7k": {
+  "checked": "2026-12-22",
+  "production": [
+   "Foeseal"
+  ],
+  "songwriting": [
+   "Prajina Lamichhane (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "1YAvGAoTAZE": {
   "checked": "2026-12-11",
   "songwriting": [
    "Buddha Lama (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "1ZfMyPp5LWM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Tsering Dhwende Sherpa (lyrics)",
+   "Jyoti Shrestha (music)"
   ],
   "sources": [
    "Spotify"
@@ -948,6 +1177,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Sareen Deoja (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "1iqKl-HRNYc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -1040,6 +1278,19 @@
    "Spotify"
   ]
  },
+ "1rF3W1AadQg": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Parash Mukarung (music)",
+   "Ramesh Kchitij (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "1rTqcZXxYIk": {
   "checked": "2026-12-11",
   "production": [
@@ -1059,6 +1310,24 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Rohit John Chettri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "1tRHOkXkxyA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "1uOCjfDvD_k": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Kafle (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -1086,6 +1355,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nepathya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "1wk82ZJg0xE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -1216,6 +1494,16 @@
    "Spotify"
   ]
  },
+ "28n9PpPbIso": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Brijesh Shrestha (music)",
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "29-7J4rVuNI": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -1248,6 +1536,42 @@
    "Spotify"
   ]
  },
+ "29wo1hcr_bc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Suresh Rai (music)",
+   "Ram Gautam (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "2Af3zGeec64": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "2BBzDpJ5jzE": {
+  "checked": "2026-12-22",
+  "production": [
+   "John Keys (arranger)",
+   "Torin Wright (arranger)",
+   "Sutter Hellwarth"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "2C1uVB-n7jY": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -1272,6 +1596,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Grzegorz Owczarek (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "2J899ob06Nc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Akash Khadka (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -1336,10 +1669,35 @@
    "Spotify"
   ]
  },
+ "2SRjgH90I6s": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "2ShVd9ZfLPc": {
   "checked": "2026-12-11",
   "songwriting": [
    "Sareen Deoja (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "2YYNvnTsGCU": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Binod Khambu (music)",
+   "Ruben Rai (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -1361,6 +1719,19 @@
   ],
   "songwriting": [
    "Kamal Khatri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "2clkkUXD1ac": {
+  "checked": "2026-12-22",
+  "production": [
+   "Kal3 Dai (co-producer)"
+  ],
+  "songwriting": [
+   "Krishu Gurung (lyrics, music)",
+   "Milan Paija (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -1536,6 +1907,15 @@
    "Spotify"
   ]
  },
+ "3705XX9hosc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "38FO9n6OfNA": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -1657,6 +2037,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Armaan Chhetri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "3UWTGElzKEM": {
+  "checked": "2026-12-22",
+  "production": [
+   "Prohdeen"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -1811,6 +2203,15 @@
    "Spotify"
   ]
  },
+ "3pKMH-1dJoQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "3rN_v3obXAQ": {
   "checked": "2026-12-11",
   "engineering": [
@@ -1933,6 +2334,31 @@
    "Spotify"
   ]
  },
+ "42de9qCw2dw": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Sulav Kadariya"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)",
+   "Dipen Dimdong (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "44NI41kd41w": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "46l33mUjMfI": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -2031,6 +2457,15 @@
    "Spotify"
   ]
  },
+ "4Hj-C0DZ19Y": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "4IEHxjBLHI0": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -2045,6 +2480,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "victor rasaily (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "4Jswf0m8J4s": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajina Lamichhane (music)"
   ],
   "sources": [
    "Spotify"
@@ -2067,6 +2511,19 @@
   "songwriting": [
    "Rikesh Rai (lyrics)",
    "Prajwal Nepal (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "4N-fDg-dZXY": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Anuraag Sharma (master)"
+  ],
+  "songwriting": [
+   "Goran Novakovic (music)",
+   "Anuraag Sharma (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -2173,6 +2630,15 @@
    "Spotify"
   ]
  },
+ "4YGFe0r420g": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Viber Saimon (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "4YGYoAxOE1s": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -2202,6 +2668,15 @@
    "Spotify"
   ]
  },
+ "4agQAC8K_Nw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "4eA4kgE2amE": {
   "checked": "2026-12-11",
   "engineering": [
@@ -2211,6 +2686,15 @@
    "noble basnet (lyrics)",
    "Yogesh Pariyar (music)",
    "Akash Chettri (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "4fOWRsk4WQU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -2234,6 +2718,15 @@
    "Birendra Keshari (music)",
    "Deepak Kahar (lyrics)",
    "Suraj Chetri (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "4hAZXRBQZY0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -2370,6 +2863,16 @@
    "Spotify"
   ]
  },
+ "4z5kZXrNpA0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Viber Saimon (lyrics)",
+   "Mec Music (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "50nlLm9Gmug": {
   "checked": "2026-12-11",
   "production": [
@@ -2386,6 +2889,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Victor Rasaily (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "54Dl0OeKISg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Satish Ghalan (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -2485,6 +2997,16 @@
    "Spotify"
   ]
  },
+ "5JQ3UYuo1Uw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kali Prasad Baskota (lyrics, music)",
+   "Manas Raaj (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "5LRJypgWlUw": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -2529,6 +3051,42 @@
    "Spotify"
   ]
  },
+ "5WCjeZd39UE": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "5XkszPOC2Dg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "5Z-l7ZG6A1Y": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Foeseal (master, mix)"
+  ],
+  "production": [
+   "Foeseal"
+  ],
+  "songwriting": [
+   "Bishal Pradhan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "5aEyJShOPP0": {
   "checked": "2026-12-11",
   "engineering": [
@@ -2537,6 +3095,28 @@
   "songwriting": [
    "Salav Maharjan (lyrics, music)",
    "Sujan Moktan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "5bbN5bn-Nyo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "5cNp4kfPaqA": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dhaulagiri Cassette Center"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (music)",
+   "Tulasi Basnet (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -2609,6 +3189,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "5q3DD40a2w8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajina Lamichhane (music)"
   ],
   "sources": [
    "Spotify"
@@ -2721,6 +3310,28 @@
    "Spotify"
   ]
  },
+ "63GsIfiH1RY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajkumar Bagar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "64CJ9QDjpkU": {
+  "checked": "2026-12-22",
+  "production": [
+   "Fulbuttey Studio Private Limited"
+  ],
+  "songwriting": [
+   "Kali Prasad Baskota (lyrics, music)",
+   "Arjun Bhattarai (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "64GIiOXY9Eg": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -2785,6 +3396,18 @@
    "Spotify"
   ]
  },
+ "6AqovQ7cUTc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Bikash Bhujel"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "6B7gW5Ptlgw": {
   "checked": "2026-12-11",
   "production": [
@@ -2822,6 +3445,22 @@
    "Spotify"
   ]
  },
+ "6Enc2IQ2cXU": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "brihat (master, mix)"
+  ],
+  "production": [
+   "Abhi Pokhrel (arranger)"
+  ],
+  "songwriting": [
+   "Abhi Pokhrel (lyrics, music)",
+   "Prajwal Aryal (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "6FEsFvZ-hqY": {
   "checked": "2026-12-11",
   "production": [
@@ -2848,6 +3487,28 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Yabesh Thapa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "6HMu36Phf2g": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "6HToe_zU3kE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin Bhattarai (music)",
+   "Bishal Shrestha (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -2911,6 +3572,31 @@
    "Shreehang Rai (music)",
    "Manahang Rai (music)",
    "Kapil Sunuwar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "6N4UhSqvj6M": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Abhi Pokhrel",
+   "Prajwal Aryal"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "6N5jFPNuiqM": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -2986,6 +3672,18 @@
    "Spotify"
   ]
  },
+ "6bUBbk5xGB0": {
+  "checked": "2026-12-22",
+  "production": [
+   "Indreni Cassette Center"
+  ],
+  "songwriting": [
+   "Naresh Dev Panta (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "6bV7fnJmoP4": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -3022,6 +3720,16 @@
    "Harish Thakur (lyrics, music)",
    "Noble Basnet (lyrics, music)",
    "Sandeep Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "6daaMsmlhbE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (music)",
+   "Raman Ghimire (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -3239,6 +3947,18 @@
    "Spotify"
   ]
  },
+ "71rk13TQp6A": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (music)",
+   "Nabin (lyrics)",
+   "Naresh (lyrics)",
+   "Pranil (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "75qbbl51ZWs": {
   "checked": "2026-12-11",
   "production": [
@@ -3268,6 +3988,28 @@
   "songwriting": [
    "Prabesh Kumar Shrestha (lyrics, music)",
    "Bishal Pradhan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "7C60PzjelCI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (music)",
+   "Anup Kunwar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "7EDv3tL-U4A": {
+  "checked": "2026-12-22",
+  "production": [
+   "Ronim (co-producer)"
+  ],
+  "songwriting": [
+   "Prajina Lamichhane (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -3304,6 +4046,18 @@
   ],
   "songwriting": [
    "Shanam Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "7ML_72nvXEc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -3349,6 +4103,15 @@
    "Spotify"
   ]
  },
+ "7TqKQF9nqOM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "7U2TBLw-6Q8": {
   "checked": "2026-12-11",
   "production": [
@@ -3356,6 +4119,15 @@
   ],
   "songwriting": [
    "Suraj Sagar Thapaliya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "7VeQsXLaayM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -3556,6 +4328,18 @@
    "Spotify"
   ]
  },
+ "7sa5reIg0P4": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Nuri /Yogesh Beats"
+  ],
+  "songwriting": [
+   "Milan Paija (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "7w1s9alX-5g": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -3573,6 +4357,19 @@
   ],
   "songwriting": [
    "Bipul Chettri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "7ypB87wU1CQ": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dhaulagiri Cassette Center"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (music)",
+   "Tulasi Basnet (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -3661,6 +4458,19 @@
    "Spotify"
   ]
  },
+ "89n42tHMWqo": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "8ACGz8NZryA": {
   "checked": "2026-12-11",
   "production": [
@@ -3720,6 +4530,15 @@
   "songwriting": [
    "Suraj Sagar Thapaliya (music)",
    "Samir Lama (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "8JHYXgsnIMs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Viber Saimon (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -3808,6 +4627,16 @@
    "Spotify"
   ]
  },
+ "8XqyAouaeCc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jyoti Shrestha (lyrics, music)",
+   "Mahesh Dong (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "8Y1NPaJLNsY": {
   "checked": "2026-12-11",
   "engineering": [
@@ -3876,6 +4705,15 @@
    "Spotify"
   ]
  },
+ "8eXM_AyynoM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "8ep_A7FenJQ": {
   "checked": "2026-12-11",
   "engineering": [
@@ -3884,6 +4722,16 @@
   "songwriting": [
    "Dipesh Lama (music)",
    "Dhruba Kc (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "8fGK7mKpHaM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bipin Chand (lyrics, music)",
+   "Nirjal Bahadur Bista (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -3924,6 +4772,18 @@
    "Spotify"
   ]
  },
+ "8jbbH9KYKG8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Sabin Rai & The Pharaoh"
+  ],
+  "songwriting": [
+   "Sabin Rai & The Pharaoh (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "8mJQQrmfQ-U": {
   "checked": "2026-12-11",
   "engineering": [
@@ -3936,6 +4796,28 @@
    "Saksham Shrestha (lyrics, music)",
    "Nawaj Ansari (lyrics, music)",
    "Sisan Baniya (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "8mh-7fToJNg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (music)",
+   "Esther Rijan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "8mq1w7HSFZ4": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Nuri"
+  ],
+  "songwriting": [
+   "Milan Paija (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -3967,6 +4849,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Sanjaya Rayamajhi (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "8qRfnZuN4zY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -4363,6 +5257,19 @@
    "Spotify"
   ]
  },
+ "9UoFPfU_KL8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Iman Bikram Shah"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)",
+   "Dmriti (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "9XqxYrU6Nd0": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -4424,6 +5331,18 @@
    "Spotify"
   ]
  },
+ "9g1bulrdQKk": {
+  "checked": "2026-12-22",
+  "production": [
+   "Indreni Cassette Center"
+  ],
+  "songwriting": [
+   "Manoj Acharya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "9gNCHzoRQ_s": {
   "checked": "2026-12-11",
   "production": [
@@ -4456,6 +5375,16 @@
    "Spotify"
   ]
  },
+ "9hItAj4I9do": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Abhi Pokhrel (lyrics, music)",
+   "Prajwal Aryal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "9hfDwdVdw7s": {
   "checked": "2026-12-11",
   "engineering": [
@@ -4482,6 +5411,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "9koS0XHJxEM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -4535,6 +5473,15 @@
   "songwriting": [
    "Sajish Shrestha (lyrics, music)",
    "Manish Bista (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "9rI4cK6xn5M": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -4651,6 +5598,21 @@
    "Spotify"
   ]
  },
+ "A4RFFSp0eJ0": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "A6IR6jaBn3Y": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -4690,11 +5652,42 @@
    "Spotify"
   ]
  },
+ "AC_0j8EKle4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin Khanal (lyrics, music)",
+   "Shishir Chhettri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ADieiznJwJ8": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ADqGG9CAwzM": {
   "checked": "2026-12-11",
   "songwriting": [
    "Prabesh Kumar Shrestha (music)",
    "Bishal Pradhan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "AEUIpQlpr-A": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Adrian Pradhan (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -4712,10 +5705,53 @@
    "Spotify"
   ]
  },
+ "AGO4IsEDKls": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ALH9mP94gmM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (lyrics, music)",
+   "Anup Kunwar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ALtgiWtA_VM": {
   "checked": "2026-12-11",
   "production": [
    "Purna Rai"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "AMRGmAh2NTk": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "AOPtYeMh97E": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -4740,6 +5776,18 @@
   ],
   "songwriting": [
    "Apurva Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ATqGLzSs_ns": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -4781,11 +5829,32 @@
    "Spotify"
   ]
  },
+ "AWcn5UET3UE": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Ankita Pun (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "AWvYwY3AvL8": {
   "checked": "2026-12-11",
   "songwriting": [
    "Wangden Sherpa (lyrics, music)",
    "Sushant Ghimire (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "AX6cySK83Vo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -4844,6 +5913,15 @@
    "Spotify"
   ]
  },
+ "AfZ-4Uib3Hg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sanjeev Gurung (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "AgwCpUTdJTY": {
   "checked": "2026-12-11",
   "production": [
@@ -4867,6 +5945,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "AkW0v-EzzC0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Akash Khadka (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -4912,10 +5999,29 @@
    "Spotify"
   ]
  },
+ "AnSiTn4DKkM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "AnczJYWQsGI": {
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ArU2IwlMTh8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (music)",
+   "Manoj Acharya (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -4934,6 +6040,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "At_di2pqZw8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Ankita Pun"
+  ],
+  "songwriting": [
+   "Shantiram Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5022,6 +6140,16 @@
    "Spotify"
   ]
  },
+ "B7MIMwTxMcs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Abhi Pokhrel (lyrics, music)",
+   "Prajwal Aryal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "B8hlmvrtjBs": {
   "checked": "2026-12-17",
   "engineering": [
@@ -5029,6 +6157,31 @@
   ],
   "production": [
    "Rohit Shakya (arranger)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "B9S1P-A1ag8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Ayush Gauchan (music)",
+   "Adhar Sherchan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "BAjrlYiD4-U": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5065,6 +6218,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Amit Amit (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "BFFDVQVR0MA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5120,6 +6282,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Diwas Budhathoki (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "BKdEhugb0Ko": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5254,6 +6428,19 @@
    "Spotify"
   ]
  },
+ "BUxXxtBD5vQ": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rakesh Oli (music)",
+   "Resham Shrees (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "BW3o7pRsEYM": {
   "checked": "2026-12-17",
   "production": [
@@ -5273,6 +6460,17 @@
   ],
   "songwriting": [
    "Sabin Pode (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "BWSJ5XOPk74": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajwal Aryal (lyrics, music)",
+   "Abhi Pokhrel (lyrics, music)",
+   "Jyohomson Dawadi (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5339,6 +6537,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Bipin Chand (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Be850Syb_Wk": {
+  "checked": "2026-12-22",
+  "production": [
+   "Firoj Bajracharya"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5424,6 +6634,19 @@
    "Spotify"
   ]
  },
+ "Bq4kcRgFlB4": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Bq5rOMrtG8w": {
   "checked": "2026-12-11",
   "production": [
@@ -5432,6 +6655,18 @@
   "songwriting": [
    "Sushant Ghimire (lyrics, music)",
    "Hari Kunwar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "BqcV4glgsy0": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5446,10 +6681,40 @@
    "Spotify"
   ]
  },
+ "ByJ30eVn6uU": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Vibynn (mix)"
+  ],
+  "songwriting": [
+   "KAAJI SAAB (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "C0iyzoSkEn0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "C4edHAiQASo": {
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "C5gvvrj6LqI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Amber Gurung (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5465,6 +6730,40 @@
    "Spotify"
   ]
  },
+ "C7X_r0l7DZo": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Ankita Pun (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "C7cobsauddQ": {
+  "checked": "2026-12-22",
+  "production": [
+   "Bikash Bhujel"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)",
+   "Bijay Maximus (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "C8x_vZe6xc4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "CA8xMTgWlCI": {
   "checked": "2026-12-11",
   "production": [
@@ -5472,6 +6771,15 @@
   ],
   "songwriting": [
    "Sushant KC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "CAzJ7koNBaU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -5507,6 +6815,16 @@
   "songwriting": [
    "Rikesh Rai (lyrics, music)",
    "Kushal Pandey (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "CICUUy22JpY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)",
+   "Nirakar Yakthumba (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5550,6 +6868,15 @@
    "Spotify"
   ]
  },
+ "COYF5-zinlI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kelsang Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "CQVsn0Co1tc": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -5577,6 +6904,18 @@
   "songwriting": [
    "Yubraj Ghale (lyrics, music)",
    "Bidesh Karki (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "CVQrA-ZtBm4": {
+  "checked": "2026-12-22",
+  "production": [
+   "Abhi Pokhrel (arranger)"
+  ],
+  "songwriting": [
+   "Prajwal Aryal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5616,6 +6955,30 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Samir Lama (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "CdZ8L9fkCY8": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "CeRliJjTLQM": {
+  "checked": "2026-12-22",
+  "production": [
+   "Goran Novakovic"
+  ],
+  "songwriting": [
+   "Mc Flo (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -5737,6 +7100,18 @@
    "Spotify"
   ]
  },
+ "CrT17aE-MQc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Cx1TVyzznAw": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -5753,6 +7128,36 @@
   ],
   "songwriting": [
    "Sajjan Vaidya (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "D1ORcbS5Zws": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Arthur Gunn",
+   "Dibesh Pokharel",
+   "Angelo Tomas"
+  ],
+  "production": [
+   "Dibesh Pokharel (arranger)",
+   "Angelo Tomas (arranger)",
+   "Arthur Gunn"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)",
+   "Angelo Tomas (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "D4OETmw4HiI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Lakpa Tamang (music)"
   ],
   "sources": [
    "Spotify"
@@ -5795,6 +7200,27 @@
   "checked": "2026-12-11",
   "production": [
    "Bluesss"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "DAzfVSkf-So": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Arjee Lama (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "DCQvCjMNXVo": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -5910,6 +7336,15 @@
    "Spotify"
   ]
  },
+ "DRt5dq4OaoA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rahul Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "DWa_HLrAW64": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -5953,6 +7388,19 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Amit Gurung (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "DdMlPhKkya0": {
+  "checked": "2026-12-22",
+  "production": [
+   "Ashish Aviral",
+   "Prakash Saput"
+  ],
+  "songwriting": [
+   "Prakash Saput (music)"
   ],
   "sources": [
    "Spotify"
@@ -6060,10 +7508,33 @@
    "Spotify"
   ]
  },
+ "DwlcmiVj2Sk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Lakpa Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "DxcNTUjKqPU": {
   "checked": "2026-12-11",
   "songwriting": [
    "Rohit Chettri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "DyrwfF3mIJ0": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Vibyn (mix)"
+  ],
+  "songwriting": [
+   "KAAJI SAAB (lyrics)",
+   "MAYURESH BEATS (music)"
   ],
   "sources": [
    "Spotify"
@@ -6163,6 +7634,19 @@
    "Spotify"
   ]
  },
+ "EDjbPlYj8YA": {
+  "checked": "2026-12-22",
+  "production": [
+   "Abhi Pokhrel"
+  ],
+  "songwriting": [
+   "Abhi Pokhrel (music)",
+   "Prajwal Aryal"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "EDuxA2-oKmA": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -6193,6 +7677,15 @@
    "Spotify"
   ]
  },
+ "EGJMRKtbBJc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Tularam Thapa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "EGibzGoSh3o": {
   "checked": "2026-12-17",
   "songwriting": [
@@ -6207,6 +7700,19 @@
   "checked": "2026-12-11",
   "production": [
    "Thajville"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "EJePBSp92VE": {
+  "checked": "2026-12-22",
+  "production": [
+   "Anup Kunwar"
+  ],
+  "songwriting": [
+   "Mausam Bhattarai (lyrics, music)",
+   "Anup Kunwar (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -6296,6 +7802,16 @@
    "Sabin Dhaugoda (music)",
    "Dhiraj Chhetri (music)",
    "Niman Chitrakar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "EaVe4mmv92c": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jyoti Shrestha (lyrics, music)",
+   "Mahesh Tamang (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -6403,12 +7919,34 @@
    "Spotify"
   ]
  },
+ "F3BlA5vH5sE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "F3pVt5T-71M": {
   "checked": "2026-12-11",
   "songwriting": [
    "Jennie Tamang (lyrics, music)",
    "Arpan Nepali (music)",
    "Subas Bhatta (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "F7HVnMtf3GY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Abhi Pokhrel"
+  ],
+  "songwriting": [
+   "Abhi Pokhrel",
+   "Prajwal Aryal"
   ],
   "sources": [
    "Spotify"
@@ -6432,6 +7970,21 @@
    "Spotify"
   ]
  },
+ "FE1-I2BlaPc": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Kumar Rana (master, mix)"
+  ],
+  "production": [
+   "Bishal Niroula (arranger)"
+  ],
+  "songwriting": [
+   "Roshan Singh (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "FEBH3gvTqqM": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -6446,6 +7999,15 @@
   "songwriting": [
    "Rikesh Rai (lyrics)",
    "Prajwal Nepal (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "FF6yzC2hxj4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sukha Raj Bahing Rai (music)"
   ],
   "sources": [
    "Spotify"
@@ -6559,6 +8121,15 @@
    "Spotify"
   ]
  },
+ "FYnz_wxfcp0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kamal Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "FaMG95mgV_g": {
   "checked": "2026-12-11",
   "production": [
@@ -6593,6 +8164,37 @@
    "Spotify"
   ]
  },
+ "FgHUzTqG254": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Dibesh Pokharel",
+   "Angelo Tomas"
+  ],
+  "production": [
+   "Arthur Gunn (arranger)",
+   "Dibesh Pokharel (arranger)",
+   "Angelo Tomas"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)",
+   "Angelo Tomas (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "FnDGK4TMxQs": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "FnKUYF49By4": {
   "checked": "2026-12-11",
   "engineering": [
@@ -6603,6 +8205,27 @@
   ],
   "songwriting": [
    "Sushant Ghimire (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Fq_lgrVgI8U": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "FuWIaNfat58": {
+  "checked": "2026-12-22",
+  "production": [
+   "Firoj Bajracharya"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -6663,6 +8286,19 @@
    "Spotify"
   ]
  },
+ "G4PWWg5RW1M": {
+  "checked": "2026-12-22",
+  "production": [
+   "Kobid Bazra (co-producer)",
+   "Shardool Shrestha (co-producer)"
+  ],
+  "songwriting": [
+   "Kelsang Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "G4SMSh0ch8E": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -6676,6 +8312,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Trishna Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "G88UPVLDp58": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -6733,6 +8378,18 @@
   ],
   "songwriting": [
    "Karan Pariyar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "GEp30uz08f4": {
+  "checked": "2026-12-22",
+  "production": [
+   "Firoj Bajracharya"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -6799,6 +8456,19 @@
    "Spotify"
   ]
  },
+ "GVBKCS_LRKc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Bharat Lama (music)",
+   "Ramesh Kshitij (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "GWqvEcNSJ48": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -6824,6 +8494,16 @@
   ],
   "songwriting": [
    "Suraj Sagar Thapaliya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "GXEEfe41Rg0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Santosh Sitaula (music)",
+   "Mc Flo (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -6889,10 +8569,40 @@
    "Spotify"
   ]
  },
+ "GdxEcJ71E78": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Kumar Rana (master)"
+  ],
+  "songwriting": [
+   "Pashupati Sharma (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "GetzmXYefLE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Gg9DMON6U3Q": {
   "checked": "2026-12-11",
   "songwriting": [
    "Mabindra Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "GgKWOv1NDRs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -6934,6 +8644,18 @@
    "Spotify"
   ]
  },
+ "Gw7HiwfHnFc": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Gw9xLoX3g40": {
   "checked": "2026-12-11",
   "production": [
@@ -6941,6 +8663,19 @@
   ],
   "songwriting": [
    "Sajjan Vaidya (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "GygyFFAcPi8": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Anuraag Sharma (mix)"
+  ],
+  "songwriting": [
+   "Goran Novakovic, Anuraag Sharma (music)",
+   "Anuraag Sharma (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -6954,6 +8689,18 @@
   "songwriting": [
    "Albatross (music)",
    "Uniq Poet (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "H-ExNmHo2xI": {
+  "checked": "2026-12-22",
+  "production": [
+   "Superstar Entertainment"
+  ],
+  "songwriting": [
+   "Yama Buddha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -6995,6 +8742,18 @@
    "Spotify"
   ]
  },
+ "H7ZODxg0yyY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "HAcLoqZO-Z0": {
   "checked": "2026-12-11",
   "production": [
@@ -7013,6 +8772,15 @@
   "songwriting": [
    "Sanjaya Rayamajhi (lyrics)",
    "Sabin Pode (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "HDKbQSkDUaQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Akash Khadka (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -7095,6 +8863,15 @@
   "songwriting": [
    "Prabesh Kumar Shrestha (music)",
    "Utsav GC (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "HVHiAq50C_Q": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Urgen Lama (music)"
   ],
   "sources": [
    "Spotify"
@@ -7229,6 +9006,15 @@
    "Spotify"
   ]
  },
+ "HomdfmbAbhM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "TRIBALRAIN SIKKIM (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Hrg5aROocpA": {
   "checked": "2026-12-11",
   "production": [
@@ -7261,6 +9047,15 @@
   "songwriting": [
    "Upendra Dahal (lyrics)",
    "Ram Krishna Thapa (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "HvrTZUo1O0Y": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajendra Thapa (music)"
   ],
   "sources": [
    "Spotify"
@@ -7312,6 +9107,15 @@
    "Spotify"
   ]
  },
+ "HyN3Eai9ZtA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "HyVXjyq8YUA": {
   "checked": "2026-12-11",
   "engineering": [
@@ -7358,10 +9162,39 @@
    "Spotify"
   ]
  },
+ "I1jEpn0qIYw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajan Raj Shiwakoti (music)",
+   "Dp Khanal (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "I4-kJJPIUbU": {
   "checked": "2026-12-11",
   "songwriting": [
    "Suraj Chhetry (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "I46jHLsfaT0": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Dibesh Pokharel",
+   "Angelo Tomas"
+  ],
+  "production": [
+   "Arthur Gunn (arranger)",
+   "Dibesh Pokharel (arranger)",
+   "Angelo Tomas"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)",
+   "Angelo Tomas (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -7388,6 +9221,16 @@
    "Spotify"
   ]
  },
+ "I7kJ9S_uPoQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Xitiz Shrestha (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "I88pFF-VhVE": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -7401,6 +9244,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "chumbak band (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "I9IvsAIKGOw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -7456,6 +9308,15 @@
    "Spotify"
   ]
  },
+ "IEuWI3DP-TI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "IGzkBZzGXHA": {
   "checked": "2026-12-11",
   "production": [
@@ -7505,6 +9366,16 @@
    "Cephas Katwal (music)",
    "Anish Tiwari (music)",
    "Srijan Shyama (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "IVxUxQpnDAA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Samyak Lama (music)",
+   "Sanjay Aryal (music)"
   ],
   "sources": [
    "Spotify"
@@ -7667,6 +9538,15 @@
    "Spotify"
   ]
  },
+ "IwlRr3Y4x_4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Arje Lama (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "IyKKKv0g8MU": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -7754,10 +9634,47 @@
    "Spotify"
   ]
  },
+ "JM8DKvozVm0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bishal Pradhan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "JPpPniYE_jY": {
   "checked": "2026-12-11",
   "songwriting": [
    "Chirag Khadka (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "JQ4NGdZ-Ly8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Dinesh 'kaji' Bantawa (music)",
+   "Hangyug Agyat (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "JQV0i263fxs": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -7794,6 +9711,32 @@
    "Spotify"
   ]
  },
+ "JTNAE28GmPA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jyoti Shrestha (music)",
+   "Mahesh Dong (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "JTrIXBdcIIY": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Manzil Bikram KC (master, mix)"
+  ],
+  "production": [
+   "1974 A.D",
+   "Manoj Kumar KC (co-producer)"
+  ],
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "JULgpYRlWz8": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -7816,6 +9759,17 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Raju Babu Shrestha (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "JXEylevaM6I": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Lay Zy (music)",
+   "Manas Ghale (lyrics, music)",
+   "Dj AJ (music)"
   ],
   "sources": [
    "Spotify"
@@ -7858,6 +9812,18 @@
    "Gongba Spikes (lyrics, music)",
    "Sahil Sen (music)",
    "Lav Sherpa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Jghz9twxKaQ": {
+  "checked": "2026-12-22",
+  "production": [
+   "Saswot Shrestha"
+  ],
+  "songwriting": [
+   "Ayush Gauchan (music)"
   ],
   "sources": [
    "Spotify"
@@ -7909,6 +9875,18 @@
    "Spotify"
   ]
  },
+ "JsIURHSh8G8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Nikesh Karki"
+  ],
+  "songwriting": [
+   "Satish Ghalan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Jy0gLuvTfXk": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -7926,6 +9904,18 @@
   ],
   "songwriting": [
    "Retroverts (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "JzqNMQd61X4": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Krishu Gurung (mix)"
+  ],
+  "songwriting": [
+   "Milan Paija (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -8011,6 +10001,19 @@
    "Spotify"
   ]
  },
+ "KBHC0zyTyn4": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "KEXZREwKipY": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -8035,10 +10038,38 @@
    "Spotify"
   ]
  },
+ "KJK0Y1y7CV4": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Sulav Kadariya"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)",
+   "Dipen Dimdong (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "KKPn-vsPECA": {
   "checked": "2026-12-11",
   "songwriting": [
    "Sushant KC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "KLi_NMSaTec": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -8122,6 +10153,38 @@
    "Spotify"
   ]
  },
+ "KTze-aTc4KM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "KVLR50eebI4": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Ganesh Gurung (music)",
+   "Mukti Gurung (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "KZNDqHI8AW4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sujan Chapagain (music)",
+   "Hark Saud (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "K_XcqhPtmzo": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -8170,6 +10233,28 @@
    "Spotify"
   ]
  },
+ "Ki3kndwRsJE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "James Pradhan (lyrics, music)",
+   "Hira Kaji Thapa (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Kj6sCn_xw60": {
+  "checked": "2026-12-22",
+  "production": [
+   "Sabin Rai & The Pharaoh"
+  ],
+  "songwriting": [
+   "Sabin Rai & The Pharaoh (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "KjRiIbAOIAY": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -8213,6 +10298,16 @@
   "checked": "2026-12-11",
   "production": [
    "Nepsek"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "KpZ4Ob8iajA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (music)",
+   "Anup Kunwar (music)"
   ],
   "sources": [
    "Spotify"
@@ -8267,6 +10362,21 @@
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "KuxRmlkzWMI": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Nuri"
+  ],
+  "production": [
+   "Hygra (co-producer)"
+  ],
+  "songwriting": [
+   "Milan Paija (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -8338,6 +10448,18 @@
    "Spotify"
   ]
  },
+ "L3iJkQi7ilc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "L4XjEuCPOJY": {
   "checked": "2026-12-11",
   "production": [
@@ -8346,6 +10468,19 @@
   "songwriting": [
    "Albatross (music)",
    "Shirish Dali (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "L6aC_lKIajY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Sabin Rai & The Pharaoh"
+  ],
+  "songwriting": [
+   "Sabin Rai & The Pharaoh (music)",
+   "Sabin Rai (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -8366,6 +10501,31 @@
   "songwriting": [
    "Buddha Lama (lyrics, music)",
    "Beebek Lama Thing (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "L7l_DntT_NU": {
+  "checked": "2026-12-22",
+  "production": [
+   "Goran Novakovic"
+  ],
+  "songwriting": [
+   "Anuraag Sharma (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "LBm6tz-htmE": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -8502,10 +10662,40 @@
    "Spotify"
   ]
  },
+ "LPms4URtklE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "LQzppAGmrZk": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saugat Hamal (master)"
+  ],
+  "songwriting": [
+   "Saugat Hamal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "LS5EVuuBbGQ": {
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "LSXhLBtg6os": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Akash Khadka (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -8520,6 +10710,28 @@
    "Spotify"
   ]
  },
+ "LTF3_6c4hxA": {
+  "checked": "2026-12-22",
+  "production": [
+   "Ipsichung Chamling Rai (arranger)"
+  ],
+  "songwriting": [
+   "Ipsichung Chamling (music)",
+   "Ghana Shyam Chamling (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "LTzhY96Pe9A": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "LVR_cq_i5eA": {
   "checked": "2026-12-11",
   "production": [
@@ -8529,6 +10741,18 @@
    "Kamal Khatri (music)",
    "Sudip Lamsal (music)",
    "Rikesh Gurung Keys (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "LWo26pxQKto": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
   ],
   "sources": [
    "Spotify"
@@ -8556,6 +10780,24 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Sareen Deoja (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "LcEKkamDs94": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jhuma Limbu (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "LeVTfD6U5jA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Tribal Rain (music)"
   ],
   "sources": [
    "Spotify"
@@ -8625,6 +10867,20 @@
    "Spotify"
   ]
  },
+ "LuQ6mDBOICs": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Anish Yonjan (music)",
+   "Til Bdr Karki (lyrics)",
+   "Suresh Kumar Thami (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "LvxrSmg7fso": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -8634,10 +10890,33 @@
    "Spotify"
   ]
  },
+ "LwC2xShsAmc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (music)",
+   "Manoj Acharya (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "LzxyNGjlkFk": {
   "checked": "2026-12-11",
   "songwriting": [
    "Sareen Deoja (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "M-wnQvXzGjk": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -8718,6 +10997,17 @@
    "Spotify"
   ]
  },
+ "MA5JmWaVpxQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Niranjan Vibyn (music)",
+   "Sakshyat Khadka (lyrics, music)",
+   "Prayas Tiwari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "MAAjU9lF7bc": {
   "checked": "2026-12-11",
   "engineering": [
@@ -8763,6 +11053,18 @@
    "Spotify"
   ]
  },
+ "MFJBXe_1kw8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Firoj Bajracharya"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "MFWH2bXCNQw": {
   "checked": "2026-12-11",
   "production": [
@@ -8785,6 +11087,28 @@
    "Spotify"
   ]
  },
+ "MFs9dqeSz-E": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Abhi Pokhrel",
+   "Prajwal Aryal"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "MIRIS9Pkojs": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Nirita Yakthumba"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "MK24OO1zgYc": {
   "checked": "2026-12-11",
   "production": [
@@ -8792,6 +11116,18 @@
   ],
   "songwriting": [
    "Sajjan Vaidya (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "MKPB9qov3dY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Firoj Bajracharya"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -8887,6 +11223,20 @@
    "Spotify"
   ]
  },
+ "MUT6kHtdPyk": {
+  "checked": "2026-12-22",
+  "production": [
+   "Arthur Gunn",
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "MUcBjuzxIEo": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -8903,6 +11253,19 @@
   ],
   "songwriting": [
    "Chirag Khadka (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "MWhYYB4FAK0": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (music)",
+   "Rajan Mukarung (music)"
   ],
   "sources": [
    "Spotify"
@@ -8971,6 +11334,20 @@
    "Spotify"
   ]
  },
+ "MjcS0Je55Fo": {
+  "checked": "2026-12-22",
+  "production": [
+   "Ronis Tandukar (arranger)",
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rai Nabin (music)",
+   "Tika Chamling (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "MlsyH36v8t0": {
   "checked": "2026-12-11",
   "engineering": [
@@ -8989,6 +11366,36 @@
   "songwriting": [
    "Ashish Rana (lyrics, music)",
    "Bidesh Karki (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "MovGL2dYP_0": {
+  "checked": "2026-12-22",
+  "production": [
+   "Garage Music"
+  ],
+  "songwriting": [
+   "Akash KC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "MqFycWPbwmQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "MqnC0qg7p1w": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9126,6 +11533,15 @@
    "Spotify"
   ]
  },
+ "NBiNQQGuFz8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "NDpwbKok3BY": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -9160,6 +11576,27 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Chirag Khadka (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "NMMhQCGmyNw": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "NNDjUyurPI8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajina Lamichhane (music)"
   ],
   "sources": [
    "Spotify"
@@ -9205,6 +11642,18 @@
   ],
   "songwriting": [
    "Apurva Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "NS4gU03uc64": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Bip Hop (master)"
+  ],
+  "songwriting": [
+   "Bhola Bikram Chamling Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9279,6 +11728,18 @@
    "Spotify"
   ]
  },
+ "NV7fDgGkpqM": {
+  "checked": "2026-12-22",
+  "production": [
+   "Sabin Rai & The Pharaoh"
+  ],
+  "songwriting": [
+   "Sabin Rai & The Pharaoh (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "NVRUCGSyBvo": {
   "checked": "2026-12-11",
   "production": [
@@ -9286,6 +11747,15 @@
   ],
   "songwriting": [
    "Wangden Sherpa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "NW067ttKMGk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Milan Paija (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9326,6 +11796,19 @@
   "songwriting": [
    "Bibek Lama (lyrics)",
    "Lakpa Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "NlBItVRVad0": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Binay Amatya (recording)",
+   "Prajwal Raj Pradhan (master, mix)"
+  ],
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9383,10 +11866,34 @@
    "Spotify"
   ]
  },
+ "NsCP-IdSW1k": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Samyak Lama (music)",
+   "Sanjay Aryal (music)",
+   "Dawa Sherpa (music)",
+   "Ridesh Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "NsNfUrV3qCc": {
   "checked": "2026-12-11",
   "songwriting": [
    "Sandip Bista (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Nw7ncql4Li8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9428,6 +11935,15 @@
    "Spotify"
   ]
  },
+ "O0FM2DtDq2c": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "O13tp62KR_M": {
   "checked": "2026-12-11",
   "engineering": [
@@ -9435,6 +11951,32 @@
   ],
   "songwriting": [
    "Cir oi (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "O1OkG-Z56ok": {
+  "checked": "2026-12-22",
+  "production": [
+   "Arthur Gunn (arranger)",
+   "Alexander Smith (arranger)",
+   "Sam Robertson (arranger)"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "O2p2ceFNpPs": {
+  "checked": "2026-12-22",
+  "production": [
+   "Sabin Rai & The Pharaoh"
+  ],
+  "songwriting": [
+   "Sabin Rai & The Pharaoh (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -9470,11 +12012,36 @@
    "Spotify"
   ]
  },
+ "O50b8VcGzok": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Manjeet Sunuwar (recording)"
+  ],
+  "production": [
+   "Prajina Lamichhane (arranger)",
+   "Ronim"
+  ],
+  "songwriting": [
+   "Prajina Lamichhane (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "O6ctjcDqwH8": {
   "checked": "2026-12-11",
   "songwriting": [
    "Rohit Chettri (music)",
    "Abhisek Bhadra (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "O6k7IP5UD-Y": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9573,6 +12140,18 @@
    "Spotify"
   ]
  },
+ "OJ06M-GvYkQ": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Anup Kunwar (master, mix)"
+  ],
+  "songwriting": [
+   "Mausam Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "OJg_ab7BIAM": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -9624,6 +12203,16 @@
    "Spotify"
   ]
  },
+ "OSbQ_JUWtVo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kishan Poudel (lyrics, music)",
+   "Kamal Parajuli (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "OTVPbdRYP0s": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -9637,6 +12226,24 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Bibash Jk (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "OU6JYNfWea8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "OUdBbqU9efA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Arjee Lama (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9686,6 +12293,33 @@
   "checked": "2026-12-17",
   "songwriting": [
    "Chakra Bam (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "OhChzNO0XCY": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Anup Kunwar (master, mix)"
+  ],
+  "songwriting": [
+   "Karunakar Bhatta (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "OigXtgsGBgU": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9791,11 +12425,52 @@
    "Spotify"
   ]
  },
+ "OtHOVpqgUCI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "James Pradhan (lyrics, music)",
+   "Hira Kaji Thapa (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "OvHORgVIOLA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Safic Hop (lyrics, music)",
+   "PARAS MASTERpain (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "OwJbkm5YpcI": {
   "checked": "2026-12-11",
   "songwriting": [
    "Rikesh Rai (lyrics)",
    "Prajwal Nepal (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "OxFsET8_Gxk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "OxO0qq6xRO4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)",
+   "Sambit (lyrics)",
+   "Pranil (lyrics)",
+   "Bideep (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -9868,12 +12543,51 @@
    "Spotify"
   ]
  },
+ "P2nS2MGJUEU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rai Nabin (music)",
+   "Keshav Rai (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "P4L3v6CXjec": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bishal Pradhan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "P5SblXMOols": {
   "checked": "2026-12-11",
   "songwriting": [
    "Ishan Raj Onta (lyrics, music)",
    "Dipesh Gurung (lyrics, music)",
    "Raunaq Singh Adhikari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "P5rrNEicft4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Anup Kunwar (music)",
+   "Mausam Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "P6b47sLNkJM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Abhi Pokhrel (lyrics, music)",
+   "Prajwal Aryal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -9938,6 +12652,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "PIsrTQODsCg": {
+  "checked": "2026-12-22",
+  "production": [
+   "Sabin Rai & The Pharaoh"
+  ],
+  "songwriting": [
+   "Sabin Rai & The Pharaoh (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -10043,6 +12769,16 @@
    "Spotify"
   ]
  },
+ "PTathiehOUA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "James Pradhan (lyrics, music)",
+   "Hira Kaji Thapa (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "PUvc92wQg0o": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -10100,6 +12836,15 @@
    "Spotify"
   ]
  },
+ "PeSTf70PBy4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "PfzZiNrZriU": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -10134,6 +12879,19 @@
   ],
   "songwriting": [
    "Bipul Chettri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Pl6vkN8sJtY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Kalyan Singh (music)",
+   "Bhupendra Khadka (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -10181,6 +12939,15 @@
    "noble basnet (lyrics)",
    "Aasis Rana (lyrics)",
    "Yogesh Pariyar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Pp9mf25Lv_w": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bishal Pradhan (music)"
   ],
   "sources": [
    "Spotify"
@@ -10260,10 +13027,28 @@
    "Spotify"
   ]
  },
+ "PwqKs-XTOIw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "PxakAdmp_AA": {
   "checked": "2026-12-11",
   "songwriting": [
    "Anish Chhetri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Pxd8cQ9H2js": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -10278,6 +13063,15 @@
    "Bishow Baral (lyrics, music)",
    "Bipin Chand (lyrics)",
    "Chirag Khadka (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Q-AhimhBNUo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Shailesh Giri (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -10316,6 +13110,21 @@
    "Spotify"
   ]
  },
+ "QAD4o9xBR4I": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Kobid Bazra"
+  ],
+  "production": [
+   "Kobid Bazra"
+  ],
+  "songwriting": [
+   "Kelsang Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "QAGoBfeMhFI": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -10344,6 +13153,28 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Surendra Man Singh (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "QCt8XXrRbFY": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "QDSngTBWLkc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Binod Baniya (music)",
+   "Mann Chhetri (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -10389,6 +13220,15 @@
    "Spotify"
   ]
  },
+ "QMBCNKlNjs4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Khadka (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "QQtV1c-4ntc": {
   "checked": "2026-12-11",
   "engineering": [
@@ -10409,6 +13249,16 @@
   "songwriting": [
    "Sushant KC (lyrics)",
    "Yodda (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "QTkr2N2H2kA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)",
+   "Nirakar Yakthumba (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -10490,11 +13340,34 @@
    "Spotify"
   ]
  },
+ "QqQF691ww-s": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saajan Shah"
+  ],
+  "songwriting": [
+   "Mahesh Khadka (music)",
+   "Sierra Acharya (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Qw3wbnzzyD4": {
   "checked": "2026-12-11",
   "songwriting": [
    "Akash Khadka (lyrics, music)",
    "Samir Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Qz7KII8VK7M": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bhupendra Roka (music)",
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -10564,6 +13437,15 @@
   ],
   "songwriting": [
    "Oasis Thapa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "RFLDuz672OA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -10697,10 +13579,28 @@
    "Spotify"
   ]
  },
+ "RhLeTpfw2GI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajina Lamichhane (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Rl8GzgWIeAw": {
   "checked": "2026-12-11",
   "songwriting": [
    "Suraj Shahi (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "RpwGzSoC0ZI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -10727,10 +13627,29 @@
    "Spotify"
   ]
  },
+ "RqebtSJDRFc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "GJas Raut (music)",
+   "Sulav Giri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "RsWfLVvVsQc": {
   "checked": "2026-12-11",
   "songwriting": [
    "Shanam Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Rsr_y3Ja1rY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -10858,6 +13777,18 @@
    "Spotify"
   ]
  },
+ "S5toQ2XBZi8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "S6TP3sh60i4": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -10872,6 +13803,15 @@
   "songwriting": [
    "Eman Lama (lyrics)",
    "Prod. ZEN (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "SAmXuaXwsGQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Arjee Lama (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -10922,6 +13862,15 @@
   ],
   "songwriting": [
    "Bhupu Pandey (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "SFvKBdMwFBg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mokshya man (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -10983,6 +13932,16 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nima Dorje Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "SZ4Nmwv0MZ0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (music)",
+   "Anup Kunwar (music)"
   ],
   "sources": [
    "Spotify"
@@ -11108,6 +14067,17 @@
    "Spotify"
   ]
  },
+ "SlIZBit6p3o": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Viber Saimon (lyrics)",
+   "Mec Music (lyrics)",
+   "CreatiBEATy Beats (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "SlZ_laAmJws": {
   "checked": "2026-12-11",
   "production": [
@@ -11169,6 +14139,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Urdeep Joshi (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "StKmjsFXLxU": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -11239,6 +14221,16 @@
    "Spotify"
   ]
  },
+ "Sym-iUQ-jCM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Raju Bhattarai (lyrics, music)",
+   "Kamal Parajuli (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "T-OaIznsnm8": {
   "checked": "2026-12-11",
   "production": [
@@ -11256,6 +14248,25 @@
   "songwriting": [
    "Shiva Pariyar (music)",
    "Sagar Phuyal (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "T1RXgkxLinE": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Dibesh Pokharel",
+   "Angelo Tomas"
+  ],
+  "production": [
+   "Arthur Gunn (arranger)",
+   "Dibesh Pokharel (arranger)",
+   "Angelo Tomas (arranger)"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)",
+   "Angelo Tomas (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -11476,6 +14487,15 @@
    "Spotify"
   ]
  },
+ "Tgq9Odkijgo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Th7gGFtJuXY": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -11608,6 +14628,15 @@
    "Spotify"
   ]
  },
+ "UHIQGTfWFto": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "UHS7pjqH1dU": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -11657,6 +14686,20 @@
   "sources": [
    "Spotify",
    "YouTube description"
+  ]
+ },
+ "UMPwJ9AJdog": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mapan Bhushal (lyrics, music)",
+   "Adrian Pradhan (lyrics, music)",
+   "Phiroj Shyangden (lyrics, music)",
+   "Nirakar Yakthumba (lyrics, music)",
+   "Sanjay Shrestha (lyrics, music)",
+   "Manoj Kumar KC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
   ]
  },
  "UOuRX6oHuAs": {
@@ -11714,6 +14757,16 @@
   ],
   "songwriting": [
    "Apurva Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "UWMJtxeIOAQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sujan Chapagain (music)",
+   "Hark Saud (music)"
   ],
   "sources": [
    "Spotify"
@@ -11796,6 +14849,19 @@
    "Spotify"
   ]
  },
+ "UloS5WMuFyo": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Kundan Rai (music)",
+   "Rajkumar Bagar (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "UmjiUgOYSQ8": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -11809,6 +14875,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Krizn Pun (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "UnY9M8Vcyeo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kamal Parajuli (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -11837,6 +14912,15 @@
   "songwriting": [
    "Bishow Baral (lyrics, music)",
    "Chirag Khadka (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "UoqlBBf5lqo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kelsang Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -11985,6 +15069,20 @@
    "Spotify"
   ]
  },
+ "V8g8ImrTyHs": {
+  "checked": "2026-12-22",
+  "production": [
+   "Anup Kunwar"
+  ],
+  "songwriting": [
+   "Anup Kunwar (music)",
+   "Karan Bhatta (music)",
+   "Karunakar Bhatta"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "V9WNzJZFdYg": {
   "checked": "2026-12-11",
   "production": [
@@ -12121,6 +15219,18 @@
    "Spotify"
   ]
  },
+ "VVBmK60g7Do": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Aman Karna"
+  ],
+  "production": [
+   "Aman Karna"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "VWXKedILxIk": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -12165,6 +15275,24 @@
    "Spotify"
   ]
  },
+ "VZfKqojCmeg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balen (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "VhtmPi8bfF0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Pranai Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Vj3M0xFxQGc": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -12201,6 +15329,16 @@
    "Spotify"
   ]
  },
+ "VpZfBz-Jh9w": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)",
+   "Rajan Payal Rai (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Vs0V6KYXd38": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -12226,6 +15364,15 @@
    "Sajish Shrestha (lyrics, music)",
    "Manish Bista (music)",
    "Luckey Sherpa (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Vu9NslmVcMY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Akash Khadka (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -12268,6 +15415,18 @@
    "Bibek Lama (lyrics, music)",
    "Jyoti Shrestha (music)",
    "Lakpa Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "VzOhrvizbrU": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Manoj Kumar KC (recording)"
+  ],
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -12355,6 +15514,15 @@
    "Spotify"
   ]
  },
+ "WJpLGI2looQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Abhi Pokhrel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "WKNwGUhgzDc": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -12423,6 +15591,16 @@
    "Spotify"
   ]
  },
+ "WQ8kqWQJ9cw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sugam Rai (lyrics, music)",
+   "Kiran Ale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "WQJ8ZnWAbx8": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -12475,6 +15653,15 @@
   ],
   "songwriting": [
    "Sajjan Vaidya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "WUkqpDAdJGM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -12583,10 +15770,44 @@
    "Spotify"
   ]
  },
+ "WohSm9QquqY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Mahesh Kafle"
+  ],
+  "songwriting": [
+   "Mahesh Kafle (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "WqxVHLoWga4": {
   "checked": "2026-12-11",
   "songwriting": [
    "Samir Lama (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "WstiluYoJ7U": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Samyak Lama (music)",
+   "Sanjay Aryal (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Wt6OHmOU7ek": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -12643,10 +15864,31 @@
    "Spotify"
   ]
  },
+ "Wx92JT6IrKY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "WxEQ2TN7HOM": {
   "checked": "2026-12-11",
   "songwriting": [
    "Kamal Khatri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "WxEUV2a1gPQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MILAN PAIJA MAGAR (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -12692,6 +15934,16 @@
    "Spotify"
   ]
  },
+ "X7w9_lKvUx8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mausam Bhattarai (lyrics, music)",
+   "Anup Kunwar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "X8tSYRWDbOA": {
   "checked": "2026-12-11",
   "production": [
@@ -12728,10 +15980,33 @@
    "Spotify"
   ]
  },
+ "XH3VKxQXEsQ": {
+  "checked": "2026-12-22",
+  "production": [
+   "Prajina Lamichhane (arranger)"
+  ],
+  "songwriting": [
+   "Prajina Lamichhane (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "XNJ0RUHNhxk": {
   "checked": "2026-12-11",
   "songwriting": [
    "UJAN SHAKYA (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "XNeKJKJO8jk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sulav Puri (lyrics)",
+   "Jijas Raut (lyrics)",
+   "Ashank KC (music)"
   ],
   "sources": [
    "Spotify"
@@ -13016,6 +16291,15 @@
    "Spotify"
   ]
  },
+ "Y9qxdVqP2Bo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nirakar Yakthumba (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "YA8A0WGch3Y": {
   "checked": "2026-12-11",
   "production": [
@@ -13023,6 +16307,15 @@
   ],
   "songwriting": [
    "Oasis Thapa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "YAJTrhbHu-0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Arjee Lama (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13049,6 +16342,19 @@
    "Spotify"
   ]
  },
+ "YMK45LKehyw": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Nabin Rai (music)",
+   "Naresh Bhattarai (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "YN7OOTzmuPg": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -13067,10 +16373,31 @@
    "Spotify"
   ]
  },
+ "YPAPMm2g8aQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "YSK1erOR2Zo": {
   "checked": "2026-12-11",
   "songwriting": [
    "Chirag Khadka (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "YUuCwpEnS-o": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13130,10 +16457,34 @@
    "Spotify"
   ]
  },
+ "YjMG2MTi37g": {
+  "checked": "2026-12-22",
+  "production": [
+   "Arthur Gunn",
+   "Alexander Smith",
+   "Sam Robertson",
+   "Aaron Dozal"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Yj_LiEYpEcI": {
   "checked": "2026-12-11",
   "songwriting": [
    "Suraj Chhetri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "YnVB7stxcrM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kamal Parajuli (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13169,6 +16520,20 @@
    "Spotify"
   ]
  },
+ "YpxsqLS-Xu4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mapan Bhushal (lyrics, music)",
+   "Adrian Pradhan (lyrics, music)",
+   "Phiroj Shyangden (lyrics, music)",
+   "Nirakar Yakthumba (lyrics, music)",
+   "Sanjay Shrestha (lyrics, music)",
+   "Manoj Kumar KC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Yq8wAD_bXfw": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -13182,6 +16547,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "YqxSQ2vwEX4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sabindra KC (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13243,6 +16617,19 @@
    "Spotify"
   ]
  },
+ "Z2MUcAnMvu4": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Arthur Gunn"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Z3jiAFwk8_c": {
   "checked": "2026-12-11",
   "engineering": [
@@ -13271,6 +16658,20 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Chirag Khadka (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ZAfhqKwqclg": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Rikesh Gurung (mix)",
+   "Kiran Singh Thapa (recording)"
+  ],
+  "songwriting": [
+   "Jhuma Limbu (music)",
+   "Swapnil Smriti (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -13319,12 +16720,46 @@
    "Spotify"
   ]
  },
+ "ZCqqt0R74vk": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ZCurfxuinD0": {
   "checked": "2026-12-11",
   "songwriting": [
    "Prashant Parajuli (lyrics, music)",
    "Nawaj Ansari (lyrics, music)",
    "Digen Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ZDRO1hUPdyc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Abhi Pokhrel"
+  ],
+  "songwriting": [
+   "Abhi Pokhrel",
+   "Prajwal Aryal"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ZDXT-3VAn1U": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajina Lamichhane (music)"
   ],
   "sources": [
    "Spotify"
@@ -13401,6 +16836,30 @@
    "Spotify"
   ]
  },
+ "ZMUMAeNqGgo": {
+  "checked": "2026-12-22",
+  "production": [
+   "Firoj Bajracharya"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ZMhsvwpQPkw": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Rohit Shakiya (master)"
+  ],
+  "songwriting": [
+   "Tribal Rain (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ZO5EQi5F8Wc": {
   "checked": "2026-12-11",
   "production": [
@@ -13422,10 +16881,28 @@
    "Spotify"
   ]
  },
+ "ZR7zNMzDzDI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ZRbf5E9QVYM": {
   "checked": "2026-12-11",
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ZTxM6zx2vzc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13462,6 +16939,15 @@
   ],
   "songwriting": [
    "Sakti Chhetri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ZcG_CiTrEDc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sugam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13511,6 +16997,15 @@
    "Spotify"
   ]
  },
+ "Zh0cIaUHPPE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Milano Paija (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ZiRfPb55fQk": {
   "checked": "2026-12-11",
   "engineering": [
@@ -13528,6 +17023,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Amit Amit (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ZnvM2D_E7Nk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "RZE Lama (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13580,6 +17084,28 @@
    "Spotify"
   ]
  },
+ "ZsXCkEbtznk": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Bikesh Bazra (recording)"
+  ],
+  "songwriting": [
+   "Sujan Chapagain (music)",
+   "Hark Saud (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "Zvj0ZvNs1DY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "Zw74t0H7szo": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -13623,6 +17149,15 @@
    "Spotify"
   ]
  },
+ "_0J1rpbxRXg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Adrian Pradhan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "_1rs5JnFDuI": {
   "checked": "2026-12-11",
   "production": [
@@ -13632,6 +17167,18 @@
    "Tara Prakash Limbu (music)",
    "Neeharika Laxmi Sahi (lyrics)",
    "Shiva Pariyar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "_3osrd4klgs": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13654,6 +17201,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Diwas Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "_8LHgsvfJaA": {
+  "checked": "2026-12-22",
+  "production": [
+   "Saswot Shrestha (arranger)"
+  ],
+  "songwriting": [
+   "Akash Khadka (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13724,6 +17283,16 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Sushant KC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "_BdefosfUlM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin Bhattarai (music)",
+   "Manoj Aacharya (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -13811,6 +17380,27 @@
    "Spotify"
   ]
  },
+ "_Tdp6Nt8x9o": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Ankita Pun (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "_Vn3UjfusJU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "_WWoXagHjTI": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -13856,6 +17446,15 @@
   ],
   "songwriting": [
    "The Firantee (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "_fbtzD8jZ20": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sugam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -13966,6 +17565,15 @@
    "Spotify"
   ]
  },
+ "_z6AGCB2tyo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "a-1vv0y_TN0": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -14044,6 +17652,15 @@
    "Spotify"
   ]
  },
+ "a6Xoe63VnKw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "a6zcQauSx3g": {
   "checked": "2026-12-11",
   "engineering": [
@@ -14079,6 +17696,21 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Chirag Khadka (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "aEzUlWhh6EI": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -14121,6 +17753,15 @@
   ],
   "songwriting": [
    "The Axe Band (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "aKzAXWA2GCc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -14184,6 +17825,24 @@
    "Spotify"
   ]
  },
+ "aR8PwgXQvpA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Shuprim Gelang Magar & Viber Saimon (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "aRZ5qOQu4Ls": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kelsang Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "aRxZ6BtXQgo": {
   "checked": "2026-12-11",
   "engineering": [
@@ -14222,6 +17881,15 @@
   ],
   "songwriting": [
    "Salav Maharjan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "a_2IcQlC5qk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -14306,6 +17974,16 @@
    "Spotify"
   ]
  },
+ "age7ILJzLM4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)",
+   "Bhadrakala Angbuhang Angbuhang Rai (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ahC5ntK9bC0": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -14319,6 +17997,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "amruQ0pwoec": {
+  "checked": "2026-12-22",
+  "production": [
+   "Roller X"
+  ],
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -14356,6 +18046,18 @@
   "songwriting": [
    "Rikesh Rai (lyrics)",
    "Prajwal Nepal (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "auFHdSCaDZ0": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -14417,10 +18119,34 @@
    "Spotify"
   ]
  },
+ "aytWQctTZoQ": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Kalyan Singh (music)",
+   "Anil Sthapit (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "azu1wFDc3RI": {
   "checked": "2026-12-11",
   "songwriting": [
    "Waiba Buddha Júlio César (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "b0fgETOm2UQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Ryan Kinder (music)",
+   "Ronny Janssen (music)",
+   "Martijn Konijnenburg (music)"
   ],
   "sources": [
    "Spotify"
@@ -14433,6 +18159,15 @@
   ],
   "songwriting": [
    "Sandip Bista (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "b6b-F_cenZM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
   ],
   "sources": [
    "Spotify"
@@ -14585,6 +18320,15 @@
    "Spotify"
   ]
  },
+ "bJFNzdbChJ4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "bK8dMjRQ5gA": {
   "checked": "2026-12-11",
   "engineering": [
@@ -14605,6 +18349,19 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "bMqbADBN0Js": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -14781,6 +18538,18 @@
    "Spotify"
   ]
  },
+ "biSZWvSeWB8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "bituOYCU3vA": {
   "checked": "2026-12-11",
   "engineering": [
@@ -14841,6 +18610,15 @@
    "Spotify"
   ]
  },
+ "bvfAXCAsYcs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "bxwwsSCDQXU": {
   "checked": "2026-12-11",
   "production": [
@@ -14862,10 +18640,29 @@
    "Spotify"
   ]
  },
+ "c0mrnc_ZBjU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Adrian Pradhan (lyrics, music)",
+   "Nirakar Yakthumba (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "c1aONU7aQ4o": {
   "checked": "2026-12-11",
   "songwriting": [
    "Trishna Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "c1qGf3OLffc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bikash Pandey (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -14942,6 +18739,25 @@
    "Spotify"
   ]
  },
+ "cDf4KMQZgzM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Abhi Pokhrel (lyrics, music)",
+   "Prajwal Aryal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "cDg1D5waznw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sanjeev Gurung (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "cDoEQtg8KP0": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -14964,6 +18780,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Yabesh Thapa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "cHlQABn3cwM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sanjeev Gurung (music)"
   ],
   "sources": [
    "Spotify"
@@ -15025,6 +18850,27 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Suraj Shahi (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "cOxE0vG03H8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Ankita Pun (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "cQb4UxF7DL8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balendra Shah (music)"
   ],
   "sources": [
    "Spotify"
@@ -15168,6 +19014,15 @@
    "Spotify"
   ]
  },
+ "chibEHh-DYA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "chn_GHs_Hy8": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -15198,6 +19053,15 @@
    "Spotify"
   ]
  },
+ "cp09IusfNW4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Tanka Budathoki (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "csoXwcbmNLw": {
   "checked": "2026-12-11",
   "production": [
@@ -15205,6 +19069,15 @@
   ],
   "songwriting": [
    "Sajjan Vaidya (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "cuT7YRVXW_4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sabin Tamang (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -15244,6 +19117,18 @@
    "Spotify"
   ]
  },
+ "cyE5-6xs2Wk": {
+  "checked": "2026-12-22",
+  "production": [
+   "Indreni Cassette Center"
+  ],
+  "songwriting": [
+   "Manoj Acharya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "cyrr7bBzK2Q": {
   "checked": "2026-12-11",
   "engineering": [
@@ -15258,6 +19143,21 @@
    "Spotify"
   ]
  },
+ "d-2bxBbSjfs": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "d5zxt3zKGvw": {
   "checked": "2026-12-17",
   "production": [
@@ -15265,6 +19165,16 @@
   ],
   "songwriting": [
    "Chirag Khadka (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "d6cESR107KE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Akash Khadka (lyrics, music)",
+   "Sanish Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -15317,6 +19227,27 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Apurva Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "dEayOwD95Ws": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai (co-producer)"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "dEiLAbZdGXE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -15382,6 +19313,15 @@
    "Spotify"
   ]
  },
+ "dN9y6NKW9Jo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Arjee Lama (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "dU-IefUUajA": {
   "checked": "2026-12-11",
   "engineering": [
@@ -15434,6 +19374,15 @@
    "Spotify"
   ]
  },
+ "ddrTgF4K6So": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kabisiromani Lekhnath Poudel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "dgkT9wzFJU4": {
   "checked": "2026-12-11",
   "engineering": [
@@ -15460,6 +19409,16 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Yabesh Thapa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "dlnpywAQs4w": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Tradiotional Folk (lyrics, music)",
+   "Phiroj Shyangden (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -15619,6 +19578,15 @@
    "Spotify"
   ]
  },
+ "e38oeE0BisI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "e3MUvUjBae8": {
   "checked": "2026-12-11",
   "production": [
@@ -15663,6 +19631,24 @@
   "songwriting": [
    "Bibash Jamarkattel (lyrics, music)",
    "Talha Anjum (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "eBWEge5mM6o": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajina Lamichhane (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "eBXqRvT4O3g": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajina Lamichhane (music)"
   ],
   "sources": [
    "Spotify"
@@ -15757,6 +19743,15 @@
    "Spotify"
   ]
  },
+ "ePZLTcxMBjg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Anup Pahari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ePlbrJl44jQ": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -15809,6 +19804,15 @@
    "Spotify"
   ]
  },
+ "eU3qoekONrc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "eU5ZtyDpSeg": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -15844,6 +19848,15 @@
    "Spotify"
   ]
  },
+ "eciKx-sapf8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Anup Pahari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ed3gHXp-PEs": {
   "checked": "2026-12-11",
   "engineering": [
@@ -15851,6 +19864,16 @@
   ],
   "songwriting": [
    "KRISHNA PUN (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "eeb6fJFK6xc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Dj AJ (music)",
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -15910,6 +19933,16 @@
    "Spotify"
   ]
  },
+ "f1ynraWUDSY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (lyrics, music)",
+   "Anup Kunwar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "f23j9IZzBvI": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -15923,6 +19956,25 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Amit Amit (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "f7ufGyo2QCA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "PURPLE G4L (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "f9VeMn2D_a8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)",
+   "Nirakar Yakthumba (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -15964,6 +20016,15 @@
   "songwriting": [
    "Young Wave (lyrics)",
    "Preezol Nepali (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "fDcNYnltZds": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sanjeev Gurung (music)"
   ],
   "sources": [
    "Spotify"
@@ -16084,6 +20145,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nabin Moktan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "fQ4v2xMCYSo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karan Bhatta (music)"
   ],
   "sources": [
    "Spotify"
@@ -16261,6 +20331,15 @@
    "Spotify"
   ]
  },
+ "fprhJeetPlg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin Rai (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "fq8vAqxqFbU": {
   "checked": "2026-12-11",
   "production": [
@@ -16313,10 +20392,34 @@
    "Spotify"
   ]
  },
+ "fuqY8VD4PXI": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "fw044CrNbK8": {
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "fwyP7cTYR7k": {
+  "checked": "2026-12-22",
+  "production": [
+   "Sabin Rai & The Pharaoh"
+  ],
+  "songwriting": [
+   "Sabin Rai & The Pharaoh (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -16379,6 +20482,18 @@
    "Lav Sherpa (lyrics, music)",
    "Sahil Sen (music)",
    "Sanjaya Shrestha (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "g2EqsEqk0H8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -16454,10 +20569,66 @@
    "Spotify"
   ]
  },
+ "gGbECudfD8k": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sabin Tamang (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "gGbPEfLqwUc": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha",
+   "Sujan Joshi"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)",
+   "Prechya Bajracharya (lyrics, music)",
+   "Sujan Joshi (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "gH7224jZlzw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "gHM4gmE2NWk": {
   "checked": "2026-12-11",
   "songwriting": [
    "Kamal Khatri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "gHtQ3MbFIcU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Brijesh Shrestha (music)",
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "gHtRcCrORGk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Lakpa Tamang (music)"
   ],
   "sources": [
    "Spotify"
@@ -16519,6 +20690,24 @@
    "Spotify"
   ]
  },
+ "gPKC8VtGKnY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "gR4O32CzbK8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "gRflauhXS5U": {
   "checked": "2026-12-11",
   "engineering": [
@@ -16565,6 +20754,15 @@
   ],
   "songwriting": [
    "Ashish Rana (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "gY7rt-LbDNw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -16628,6 +20826,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Sushant KC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "h0LD3F0xzPE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kalpana Basnet (music)"
   ],
   "sources": [
    "Spotify"
@@ -16719,6 +20926,15 @@
    "Spotify"
   ]
  },
+ "hACmwSRkiDM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "hBaSH1VMAOg": {
   "checked": "2026-12-11",
   "production": [
@@ -16738,6 +20954,27 @@
   ],
   "songwriting": [
    "Bipin Chand (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "hG8IyNYumK8": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kali Prasad Baskota (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "hH-NtFcvGq8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -16830,6 +21067,15 @@
    "Spotify"
   ]
  },
+ "hXJbcu9Pm0g": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "hZQbvaF_geo": {
   "checked": "2026-12-11",
   "production": [
@@ -16884,6 +21130,16 @@
   "songwriting": [
    "Samir Shrestha (lyrics, music)",
    "Bishal Pradhan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "hfNUlZbM5IE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Viber Saimon (lyrics)",
+   "Easy on beat (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -16960,6 +21216,19 @@
    "Spotify"
   ]
  },
+ "huSpPjWkk24": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Padam Rajan Magar (music)",
+   "Thir Thapa Magar (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "hvuNdt2Z0qs": {
   "checked": "2026-12-11",
   "engineering": [
@@ -16978,6 +21247,23 @@
   "songwriting": [
    "Arpan Nepali (music)",
    "Jennie Tamang (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "hzZ0xgnEr1c": {
+  "checked": "2026-12-22",
+  "production": [
+   "Manjeet Sunuwar (arranger)",
+   "Jitu Shrestha (arranger)",
+   "Nepsek",
+   "Ronim"
+  ],
+  "songwriting": [
+   "Ayush Gauchan (lyrics, music)",
+   "Manjeet Sunuwar (music)",
+   "Jitu Shrestha (music)"
   ],
   "sources": [
    "Spotify"
@@ -17009,6 +21295,30 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Sareen Deoja (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "i2qCt5qsyG8": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "i4LKULh4wEw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Samyak Lama (music)",
+   "Sanjay Aryal (music)",
+   "Dawa Sherpa (music)",
+   "Ridesh Tamang (music)"
   ],
   "sources": [
    "Spotify"
@@ -17191,6 +21501,18 @@
    "Spotify"
   ]
  },
+ "iP6BHlf9WLE": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rajan Mukarung (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "iS0qAS6-DIQ": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -17276,6 +21598,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Jyoti Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ihLvjEZr4fU": {
+  "checked": "2026-12-22",
+  "production": [
+   "Saksham Shrestha (arranger)"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -17427,6 +21761,15 @@
    "Spotify"
   ]
  },
+ "j6Qv37A13ow": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "j81Q0nBciUI": {
   "checked": "2026-12-11",
   "production": [
@@ -17458,10 +21801,67 @@
    "Spotify"
   ]
  },
+ "jAjqVvMR8ao": {
+  "checked": "2026-12-22",
+  "production": [
+   "Nikesh Karki"
+  ],
+  "songwriting": [
+   "Satish Ghalan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "jBTiNm77iUc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "jCRPDIOkJ1M": {
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "jIh6Cn__Yrg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Pramod Kharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "jJFsGT37bfs": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Albert Scott"
+  ],
+  "songwriting": [
+   "Prashant Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "jJora0YFvM8": {
+  "checked": "2026-12-22",
+  "production": [
+   "Nikesh Karki"
+  ],
+  "songwriting": [
+   "Satish Ghalan (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -17497,6 +21897,19 @@
    "Spotify"
   ]
  },
+ "jQPxBwPBpRI": {
+  "checked": "2026-12-22",
+  "production": [
+   "brihat"
+  ],
+  "songwriting": [
+   "Abhi Pokhrel",
+   "Prajwal Aryal"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "jTdxMIVV_FY": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -17510,6 +21923,16 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "jWVl6301O-U": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)",
+   "Rajan Mukarung (music)"
   ],
   "sources": [
    "Spotify"
@@ -17570,6 +21993,28 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "jgoP5qzc6hM": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Subahs Kuthumi Rai (music)",
+   "Ram Shova Rai (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "jk0Pnj8WCmE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -17652,6 +22097,15 @@
    "Spotify"
   ]
  },
+ "jyTU0y-Y548": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Tek Bhandari (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "jywR0Sy7rr8": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -17697,6 +22151,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "k95ie1yd0i0": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Shambhu Tandukar (recording)"
+  ],
+  "songwriting": [
+   "Shambhu Tandukar Tandukar (music)"
   ],
   "sources": [
    "Spotify"
@@ -17781,6 +22247,20 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Amrit Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "kGCkfwM1idA": {
+  "checked": "2026-12-22",
+  "production": [
+   "Abhisek Bhadra",
+   "Rachana Dahal"
+  ],
+  "songwriting": [
+   "Abhisek Bhadra (music)",
+   "Rachana Dahal (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -17872,6 +22352,15 @@
    "Spotify"
   ]
  },
+ "kdoqReYFN7M": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ke08z9Gx_mo": {
   "checked": "2026-12-11",
   "engineering": [
@@ -17932,6 +22421,18 @@
    "Spotify"
   ]
  },
+ "kgffGoodzLI": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rohit Shakya"
+  ],
+  "songwriting": [
+   "Ayush Gauchan (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "khX6HRR2B80": {
   "checked": "2026-12-11",
   "production": [
@@ -17954,10 +22455,28 @@
    "Spotify"
   ]
  },
+ "kn7_4QvYcVg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Yash Kumar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "knWmUhshs8s": {
   "checked": "2026-12-11",
   "songwriting": [
    "Rijan Dangi (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "koQ4P9m-UCs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -18004,6 +22523,15 @@
   "songwriting": [
    "Diwas Gurung (lyrics, music)",
    "Bikash Rajkarnikar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "kxw4W5XkiXY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -18057,11 +22585,34 @@
    "Spotify"
   ]
  },
+ "l6Tmy9yLnZQ": {
+  "checked": "2026-12-22",
+  "production": [
+   "Niran Dangol"
+  ],
+  "songwriting": [
+   "Niran Dangol (music)",
+   "Bishal Roka Magar (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "l7YfRtDPCOs": {
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)",
    "Digen Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "lCJRnlXy6SM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jijas Raut (lyrics)",
+   "Sulav Puri (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -18119,6 +22670,16 @@
    "Spotify"
   ]
  },
+ "lNvtDx1outs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kali Prasad Baskota (music)",
+   "Shrawan Mukarung (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "lP5ipk3Gqno": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -18164,6 +22725,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "chumbak band (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "lWXI-ScsK8M": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajina Lamichhane (music)"
   ],
   "sources": [
    "Spotify"
@@ -18338,6 +22908,19 @@
    "Spotify"
   ]
  },
+ "lpsTGV35A94": {
+  "checked": "2026-12-22",
+  "production": [
+   "Abhi Pokhrel"
+  ],
+  "songwriting": [
+   "Abhi Pokhrel",
+   "Prajwal Aryal"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "lpworKgRYbM": {
   "checked": "2026-12-11",
   "production": [
@@ -18350,10 +22933,35 @@
    "Spotify"
   ]
  },
+ "lrvP1hJ19ow": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "lsqbpw67hSs": {
   "checked": "2026-12-11",
   "production": [
    "Rohit Shakya (arranger)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "lvWnomkTiVY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -18372,6 +22980,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "lylOIvtPAfM": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -18404,10 +23024,32 @@
    "Spotify"
   ]
  },
+ "m1cNW7dhQq4": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Anuraag Sharma (master)"
+  ],
+  "songwriting": [
+   "Goran Novakovic (music)",
+   "Anuraag Sharma (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "m4M0mqiT-l0": {
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "m4Tj1EfRKlg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Ridesh Tamang (music)"
   ],
   "sources": [
    "Spotify"
@@ -18421,6 +23063,19 @@
   "songwriting": [
    "Samir Shrestha (lyrics, music)",
    "Sabal Dev Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "m8NiJbyPGrk": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dhaulagiri Cassette Center"
+  ],
+  "songwriting": [
+   "Milan Moktan (music)",
+   "Navaraj Lamsal (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -18494,6 +23149,18 @@
    "Spotify"
   ]
  },
+ "mHPPirQoPtc": {
+  "checked": "2026-12-22",
+  "production": [
+   "Suvam Gurung (co-producer)"
+  ],
+  "songwriting": [
+   "Suvam Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "mN3KAV0Lyoo": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -18525,6 +23192,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Sareen Deoja (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "mRKBbCswJVA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -18576,11 +23252,29 @@
    "Spotify"
   ]
  },
+ "mdZwjCPwSes": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "mdfL4xS3YZU": {
   "checked": "2026-12-11",
   "songwriting": [
    "Sanjal Bikram bhandari (music)",
    "Rijan Dangi (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "me6CmKK3Vdo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balen Shah (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -18641,6 +23335,15 @@
   ],
   "songwriting": [
    "Suraj Sagar Thapaliya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "mku3S_jiVaA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Akash Khadka (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -18723,6 +23426,21 @@
    "Spotify"
   ]
  },
+ "mxSTYXc6-3g": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "mz1Z7hCHXcA": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -18800,11 +23518,32 @@
    "Spotify"
   ]
  },
+ "n7C7oXShSqE": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "n7V2ODcVWpw": {
   "checked": "2026-12-11",
   "songwriting": [
    "Sajish Shrestha (lyrics, music)",
    "Manish Bista (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "nAP7RKDmLt4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -18973,6 +23712,15 @@
    "Spotify"
   ]
  },
+ "nba96wRJk-U": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mokshya man (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "neKHfJ9gmwc": {
   "checked": "2026-12-11",
   "production": [
@@ -18981,6 +23729,16 @@
   ],
   "songwriting": [
    "Kamal Khatri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "nePBoEMLp_w": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jyoti Shrestha (music)",
+   "Mahesh Dong (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -19141,6 +23899,19 @@
    "Spotify"
   ]
  },
+ "nwi5Z9erjvY": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Badal Limbu (music)",
+   "Kiran Chemjong (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "nyYMzy7CTSg": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -19199,6 +23970,15 @@
   ],
   "songwriting": [
    "Salav Maharjan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "o4Vl4MeYEd0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Suraj Thapa (music)"
   ],
   "sources": [
    "Spotify"
@@ -19285,6 +24065,18 @@
   ],
   "songwriting": [
    "Oasis Thapa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "oJrXiIO2fjM": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
   ],
   "sources": [
    "Spotify"
@@ -19466,6 +24258,15 @@
    "Spotify"
   ]
  },
+ "ox0WNz-5H3I": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kamal Parajuli (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "oxSTWr9edmA": {
   "checked": "2026-12-11",
   "production": [
@@ -19483,6 +24284,15 @@
   "songwriting": [
    "Jabesh Thapa (lyrics, music)",
    "Mahesh Tamang (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "oyvVvUZXPL0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
   ],
   "sources": [
    "Spotify"
@@ -19516,10 +24326,42 @@
    "Spotify"
   ]
  },
+ "p27HlAmReGc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Prajwal Aryal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "p2bT_b_0XYE": {
   "checked": "2026-12-11",
   "songwriting": [
    "Amit Amit (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "p9Md2Y8UTEA": {
+  "checked": "2026-12-22",
+  "production": [
+   "Anup Kunwar"
+  ],
+  "songwriting": [
+   "Karunakar Bhatta (lyrics, music)",
+   "Anup Kunwar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "p9gnwriM9SI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manose Singh (lyrics, music)",
+   "Sanjay Shrestha (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -19534,6 +24376,15 @@
    "Shashwot Khadka (lyrics, music)",
    "Oasis Thapa (lyrics, music)",
    "Salav Maharjan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "pAlff8W0Juk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -19619,6 +24470,16 @@
    "Spotify"
   ]
  },
+ "pUOE-I6AcA4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bhim Bc (music)",
+   "Himangshu Rayamajhi (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "pV_WKROCbfI": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -19636,6 +24497,16 @@
   ],
   "songwriting": [
    "Shanam Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "pX06VT6IYAo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Brijesh Shrestha (music)",
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -19683,6 +24554,19 @@
   ],
   "songwriting": [
    "noble basnet (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "phrKe40LC-k": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Shantiram Rai (music)",
+   "Dr Dr (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -19756,6 +24640,16 @@
   ],
   "songwriting": [
    "Bhupu Pandey (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "psJbsXOBdpg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jhuma Limbu (music)",
+   "Bhupal Rai (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -19880,6 +24774,18 @@
    "Spotify"
   ]
  },
+ "q8ZrOgLCeRI": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Manzil Bikram Kc (mix, recording)"
+  ],
+  "songwriting": [
+   "Suvam Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "qAjRc1DCZSw": {
   "checked": "2026-12-11",
   "production": [
@@ -19922,6 +24828,25 @@
    "Samir Dhakal (lyrics)",
    "Ankush Adhikari (lyrics)",
    "Cephas Katwal (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "qI50g4iBU7w": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sanjeev Gurung (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "qIJ6IHTCVhg": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Drip Chamling (lyrics)",
+   "Mahesh Khadka (music)"
   ],
   "sources": [
    "Spotify"
@@ -20002,6 +24927,18 @@
    "Spotify"
   ]
  },
+ "qbOmuX16-aI": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "qcesS75f7u0": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -20051,6 +24988,19 @@
    "Spotify"
   ]
  },
+ "qmB5jyqDJYk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Swapnil Sharma (music)",
+   "Samyak Lama (music)",
+   "Sanjay Aryal (music)",
+   "Dawa Sherpa (music)",
+   "Ridesh Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "qnAXj5ZlSJg": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -20085,6 +25035,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Lemy Kilmister (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "qrNRYmDkDbQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Balen Shah (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -20160,6 +25119,15 @@
    "Spotify"
   ]
  },
+ "qypIkzR5RgE": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "qzJ8t8QWklk": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -20215,6 +25183,15 @@
    "Spotify"
   ]
  },
+ "r4EA--IKFHc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kelsang Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "r4oIBaePiXo": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -20237,6 +25214,30 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "r7TS1jBBJ50": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "brihat (master, mix)"
+  ],
+  "songwriting": [
+   "Abhi Pokhrel (lyrics, music)",
+   "Prajwal Aryal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "r898F1gMILs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Lay Zy (music)",
+   "Dj AJ (music)",
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -20326,6 +25327,30 @@
    "Spotify"
   ]
  },
+ "rId5NLv9ClQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mokshya man (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "rJ20tWv-Urg": {
+  "checked": "2026-12-22",
+  "production": [
+   "Arthur Gunn (arranger)",
+   "Alexander Smith (arranger)",
+   "Sam Robertson (arranger)",
+   "Aaron Dozal (arranger)"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "rJFytROYu6s": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -20347,6 +25372,18 @@
   "songwriting": [
    "Sushant Ghimire (lyrics, music)",
    "Ananta Poudel (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "rL3AgiAsqCQ": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saugat Hamal (master)"
+  ],
+  "songwriting": [
+   "Saugat Hamal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -20440,6 +25477,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "r_h9Ee0l_XA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -20623,6 +25669,15 @@
    "Spotify"
   ]
  },
+ "rukpImZRKK4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "rxHtfniTRCw": {
   "checked": "2026-12-11",
   "engineering": [
@@ -20638,6 +25693,16 @@
    "Spotify"
   ]
  },
+ "rxwNnfTPTAs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jhuma Limbu (music)",
+   "Amber Gurung (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "s2cqTqXx6LU": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -20646,6 +25711,25 @@
    "Bibek Tamang (music)",
    "Lav Sherpa (lyrics, music)",
    "Sanjaya Shrestha (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "s2mwvm70b3U": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Dibesh Pokharel",
+   "Angelo Tomas"
+  ],
+  "production": [
+   "Arthur Gunn (arranger)",
+   "Dibesh Pokharel (arranger)",
+   "Angelo Tomas"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)",
+   "Angelo Tomas (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -20740,6 +25824,18 @@
    "Spotify"
   ]
  },
+ "sDLDaJIx6hI": {
+  "checked": "2026-12-22",
+  "production": [
+   "Bip Hop (arranger)"
+  ],
+  "songwriting": [
+   "Rajesh Payal Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "sF7c7VijmNI": {
   "checked": "2026-12-11",
   "production": [
@@ -20756,6 +25852,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Bidesh Karki (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "sGsFyqXjX64": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manose Singh (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -20791,6 +25896,25 @@
    "Spotify"
   ]
  },
+ "sL9YuvnxqtI": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Dibesh Pokharel",
+   "Angelo Tomas"
+  ],
+  "production": [
+   "Arthur Gunn (arranger)",
+   "Dibesh Pokharel (arranger)",
+   "Angelo Tomas (arranger)"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)",
+   "Angelo Tomas (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "sLqIctUfdfU": {
   "checked": "2026-12-11",
   "engineering": [
@@ -20821,6 +25945,18 @@
    "Spotify"
   ]
  },
+ "sNbuTZWD4TU": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "sNgSAtls4cs": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -20837,6 +25973,38 @@
   ],
   "songwriting": [
    "Akash chettri (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "sRGgThdyKaI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Milan Paija (lyrics, music)",
+   "Jit Kandel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "sRy1aFQ4E7U": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "sTdo2vuyctM": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bibek Bastola (lyrics, music)",
+   "Kamal Parajuli (music)"
   ],
   "sources": [
    "Spotify"
@@ -20877,6 +26045,18 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "sj7Ix0FiPuI": {
+  "checked": "2026-12-22",
+  "production": [
+   "Yash Kumar"
+  ],
+  "songwriting": [
+   "Yash Kumar (music)"
   ],
   "sources": [
    "Spotify"
@@ -20942,6 +26122,50 @@
    "Spotify"
   ]
  },
+ "sozknz7aewY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Jyoti Shrestha (music)",
+   "Mahesh Dong (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "sr0IOCdRxNI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)",
+   "Tek Bahadur Bhandari (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "srsa8TSNMDY": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ss86gvKoCjY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Sanjeev Gurung (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "sse42u6x2wM": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -20980,6 +26204,18 @@
   "songwriting": [
    "Oshin Karki (lyrics)",
    "Bishow Baral (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "sy3LLcKG5TQ": {
+  "checked": "2026-12-22",
+  "production": [
+   "Indreni Cassette Center"
+  ],
+  "songwriting": [
+   "Manoj Acharya (music)"
   ],
   "sources": [
    "Spotify"
@@ -21033,6 +26269,25 @@
    "Spotify"
   ]
  },
+ "t9ThPeTcoUc": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Dibesh Pokharel",
+   "Angelo Tomas"
+  ],
+  "production": [
+   "Arthur Gunn (arranger)",
+   "Dibesh Pokharel (arranger)",
+   "Angelo Tomas"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)",
+   "Angelo Tomas (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "tA0driv32Rg": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -21080,6 +26335,18 @@
    "Spotify"
   ]
  },
+ "tEXfkumbVBo": {
+  "checked": "2026-12-22",
+  "production": [
+   "Bikash Bhujel"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "tEa8QBXERes": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -21102,6 +26369,33 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Diwas Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "tG4suKjN7Ms": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "tGQiWiOqKm4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Saugat Hamal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "tH6I2oINlPQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kamal Parajuli (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -21172,6 +26466,18 @@
   ],
   "songwriting": [
    "Sushant Ghimire (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "tZCDM8MJK7U": {
+  "checked": "2026-12-22",
+  "production": [
+   "Prajina"
+  ],
+  "songwriting": [
+   "Prajina Lamichhane (music)"
   ],
   "sources": [
    "Spotify"
@@ -21251,6 +26557,18 @@
    "Spotify"
   ]
  },
+ "th352DifY20": {
+  "checked": "2026-12-22",
+  "production": [
+   "kiwi"
+  ],
+  "songwriting": [
+   "Satish Ghalan (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "th5enAx2R2A": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -21291,6 +26609,15 @@
   "songwriting": [
    "Sushant Ghimire (lyrics, music)",
    "Manoj Kumar K.C (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "tpuoY0zZFhc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Phiroj Shyangden (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -21346,6 +26673,16 @@
    "Spotify"
   ]
  },
+ "u5-AFwotDSY": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Viber Saimon (lyrics)",
+   "Mellow Beats (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "u5qaZlFKoyM": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -21396,6 +26733,15 @@
    "Spotify"
   ]
  },
+ "u9h9TKDcHwA": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "uA_VEGefWEs": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -21414,6 +26760,18 @@
   ],
   "songwriting": [
    "Kamal Khatri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "uEH7Gt5M_NU": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -21472,6 +26830,16 @@
    "Spotify"
   ]
  },
+ "uJFCwEvKVII": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Lakpa Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "uJpbasHVLQ4": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -21486,6 +26854,16 @@
   "songwriting": [
    "Shiva Pariyar (music)",
    "Prakash Bista\"Shunya Prakash (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "uMfqSeTjuVk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Karunakar Bhatta (music)",
+   "Anup Kunwar (music)"
   ],
   "sources": [
    "Spotify"
@@ -21546,6 +26924,32 @@
    "Spotify"
   ]
  },
+ "uXN6wT9Qz18": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Swapnil Sharma (music)",
+   "Samyak Lama (music)",
+   "Sanjay Aryal (music)",
+   "Dawa Sherpa (music)",
+   "Ridesh Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "uYET_Fzwwig": {
+  "checked": "2026-12-22",
+  "production": [
+   "Rajesh Payal Rai"
+  ],
+  "songwriting": [
+   "Rajaesh Payal Rai (music)",
+   "Rajan Mukarung (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "uYa2r1q-mNg": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -21590,6 +26994,42 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Lil Jhola & 4zdripp (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "udI9Qjzo9oQ": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "ueOkyI3XD5s": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "uf_JNNiygXY": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Kumar Rana (master)"
+  ],
+  "production": [
+   "Bishwas Nepal (arranger)"
+  ],
+  "songwriting": [
+   "Pashupati Sharma (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -21658,6 +27098,16 @@
   "songwriting": [
    "Gopi Dahal (lyrics)",
    "Shiva Pariyar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "upiBXadwIRk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Abhi Pokhrel (lyrics, music)",
+   "Prajwal Aryal (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -21835,6 +27285,15 @@
    "Spotify"
   ]
  },
+ "vE4Y2t_1t5E": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Viber Saimon (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "vENw1iwDx-4": {
   "checked": "2026-12-11",
   "production": [
@@ -21852,6 +27311,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Trishna Gurung (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "vKTG1PY8LvU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -21957,6 +27425,17 @@
    "Spotify"
   ]
  },
+ "vgsqvkokidw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Dayjen Shrestha (lyrics)",
+   "Lakpa Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "vlR4WCbT2S8": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -22013,10 +27492,28 @@
    "Spotify"
   ]
  },
+ "vqwqLdRVPRo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajan Raj Shiwakoti (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "vsVkdP7ZFqo": {
   "checked": "2026-12-11",
   "songwriting": [
    "Aryan Magar (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "vuGgf_7LDyU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "1974 A.D (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -22078,6 +27575,15 @@
   ],
   "songwriting": [
    "The Axe Band (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "w0bpKlPUqso": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -22214,6 +27720,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Sanjaya Rayamajhi (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "wLp6rpPe8fc": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -22382,6 +27897,27 @@
    "Spotify"
   ]
  },
+ "wmlCWfXlGxw": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kshitiz Shrestha (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "wnBak_wnmNw": {
+  "checked": "2026-12-22",
+  "production": [
+   "Firoj Bajracharya"
+  ],
+  "songwriting": [
+   "Rachana Dahal (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "wnMJmFd-H-4": {
   "checked": "2026-12-11",
   "production": [
@@ -22389,6 +27925,18 @@
   ],
   "songwriting": [
    "Bipul Chettri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "wnXwSoNfs6k": {
+  "checked": "2026-12-22",
+  "production": [
+   "Nikesh Karki"
+  ],
+  "songwriting": [
+   "Satish Ghalan (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -22420,10 +27968,41 @@
    "Spotify"
   ]
  },
+ "wosec4uFY3s": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Arthur Gunn"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "wtNgTDdSu8g": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "MOKSHYA MUSIC (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "wuI_Td9CEZY": {
   "checked": "2026-12-11",
   "songwriting": [
    "Apurva Tamang (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "wvi-j_sbcaU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Arjee Lama (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -22475,11 +28054,47 @@
    "Spotify"
   ]
  },
+ "x-1yv0EI6oI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Yash Kumar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "x2fMJoY6Vng": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "x3PHKmCUTDM": {
   "checked": "2026-12-11",
   "songwriting": [
    "Niswon Ruchal (music)",
    "ITISH' Kishor Pariyar (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "x3PnXnmldWo": {
+  "checked": "2026-12-22",
+  "production": [
+   "Sabin Rai & The Pharaoh"
+  ],
+  "songwriting": [
+   "Sabin Rai & The Pharaoh (lyrics)"
   ],
   "sources": [
    "Spotify"
@@ -22563,6 +28178,24 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Nawaj Ansari (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "xDARgLDLn8Y": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "xEk08dDk8jo": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Kafle (music)"
   ],
   "sources": [
    "Spotify"
@@ -22715,6 +28348,15 @@
    "Spotify"
   ]
  },
+ "xhoOszbYaZU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Bhimsen Rai (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "xqufHPjwZtI": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -22732,6 +28374,18 @@
   ],
   "songwriting": [
    "Jabesh Thapa (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "xrVsJzhUTkA": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -22789,6 +28443,26 @@
    "Spotify"
   ]
  },
+ "xxihRqiIlk0": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Oshin Karki (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "xy1gicNITfs": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Ashish Aviral (music)",
+   "Ek Narayan Bhandari (lyrics)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "y0HYFYlwjIA": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -22812,6 +28486,15 @@
   "checked": "2026-12-11",
   "songwriting": [
    "The Axe (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "y6JYzSHlx2Y": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Manas Ghale (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -23015,6 +28698,18 @@
    "Spotify"
   ]
  },
+ "yjBE9zCTXHM": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "ykFYDpjcwhY": {
   "checked": "2026-12-11",
   "engineering": [
@@ -23041,6 +28736,23 @@
   "songwriting": [
    "Utsaha Joshi (lyrics, music)",
    "Bidesh Karki (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "yo0mBWFKyPI": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha",
+   "Suraj Shahi"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)",
+   "Suraj Shahi (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -23081,6 +28793,15 @@
    "Spotify"
   ]
  },
+ "yrex6ug5RnI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "yuOHudUhAhs": {
   "checked": "2026-12-11",
   "production": [
@@ -23088,6 +28809,15 @@
   ],
   "songwriting": [
    "Bipul Chettri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "yubyB6onkwk": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kamal k. Chhetri (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -23111,6 +28841,15 @@
    "Spotify"
   ]
  },
+ "yxkcIgxa3EI": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Kelsang Shrestha (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "yzlA_Nw5qhE": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -23128,6 +28867,15 @@
   ],
   "songwriting": [
    "Bipul Chettri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "z0PdfyyH4vU": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Rajesh Payal Rai (music)"
   ],
   "sources": [
    "Spotify"
@@ -23185,6 +28933,19 @@
   "checked": "2026-12-11",
   "songwriting": [
    "Ashish Rana (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "zCEzoBVO4MA": {
+  "checked": "2026-12-22",
+  "production": [
+   "Dibesh Pokharel",
+   "Diwas Gurung"
+  ],
+  "songwriting": [
+   "Dibesh Pokharel (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -23311,10 +29072,31 @@
    "Spotify"
   ]
  },
+ "zM1VFAHwnJ0": {
+  "checked": "2026-12-22",
+  "production": [
+   "Indreni Cassette Center"
+  ],
+  "songwriting": [
+   "Manoj Acharya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "zOKWsnPBq6o": {
   "checked": "2026-12-11",
   "songwriting": [
    "Rohit Shakya (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "zOPXUhqhHm4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -23357,6 +29139,16 @@
    "Spotify"
   ]
  },
+ "zTV2pGLs09Q": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Mahesh Tamang (lyrics)",
+   "Jyoti Shrestha (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "zUMp6ifTJ1Y": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -23383,6 +29175,15 @@
   ],
   "songwriting": [
    "Kamal Khatri (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "zWD1vUTXqX4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Nabin K Bhattarai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
@@ -23493,6 +29294,22 @@
    "Spotify"
   ]
  },
+ "ziG5A3vUemM": {
+  "checked": "2026-12-22",
+  "engineering": [
+   "Saksham Shrestha (master)"
+  ],
+  "production": [
+   "Saksham Shrestha"
+  ],
+  "songwriting": [
+   "Saksham Shrestha (lyrics, music)",
+   "Appeal Paudel (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "zizXZdDf0M8": {
   "checked": "2026-12-11",
   "songwriting": [
@@ -23541,11 +29358,33 @@
    "Spotify"
   ]
  },
+ "zpzFBC-O6Z4": {
+  "checked": "2026-12-22",
+  "songwriting": [
+   "Samyak Lama (music)",
+   "Sanjay Aryal (music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
  "zrH-g4rQ86Q": {
   "checked": "2026-12-11",
   "songwriting": [
    "Bibash Jamarkattel (lyrics, music)",
    "Sushil Gautam (lyrics, music)"
+  ],
+  "sources": [
+   "Spotify"
+  ]
+ },
+ "zrjXeGuxLTE": {
+  "checked": "2026-12-22",
+  "production": [
+   "Diwas Gurung (arranger)"
+  ],
+  "songwriting": [
+   "Bartika Eam Rai (lyrics, music)"
   ],
   "sources": [
    "Spotify"
