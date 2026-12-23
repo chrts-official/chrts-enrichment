@@ -6,10 +6,10 @@
   "tries": 1
  },
  "aman": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "id": null,
   "name": "Aman",
-  "tries": 1
+  "tries": 2
  },
  "bajra": {
   "checked": "2026-12-11",
@@ -40,10 +40,10 @@
   "tries": 1
  },
  "kalodin": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "id": null,
   "name": "kalodin",
-  "tries": 1
+  "tries": 2
  },
  "kalu-man": {
   "checked": "2026-12-11",
@@ -68,10 +68,10 @@
   "name": "Monkey Temple Nepal"
  },
  "nasty-aka-donjean": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "id": null,
   "name": "Nasty aka Donjean",
-  "tries": 1
+  "tries": 2
  },
  "rex": {
   "checked": "2026-12-11",
@@ -79,9 +79,11 @@
   "name": "Rex"
  },
  "sacar-aka-lil-buddha": {
-  "checked": "2026-12-17",
-  "id": null,
+  "by_hand": true,
+  "checked": "2026-12-23",
+  "id": "3weEbZpMIvB6dHJjuXqcqB",
   "name": "SACAR aka Lil Buddha",
+  "spotify_name": "Swoopna Suman",
   "tries": 2
  },
  "shadow-g-music": {
@@ -90,15 +92,17 @@
   "name": "Shadow G"
  },
  "shuprim-magar": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "id": null,
   "name": "Shuprim Magar",
-  "tries": 1
+  "tries": 2
  },
  "swopna-suman": {
-  "checked": "2026-12-17",
-  "id": null,
+  "by_hand": true,
+  "checked": "2026-12-23",
+  "id": "2KDTINgANslhPVBfLpNlz0",
   "name": "Swopna Suman",
+  "spotify_name": "SACAR",
   "tries": 2
  },
  "the-dreamcatchers": {
@@ -129,9 +133,9 @@
   "name": "Young Wave"
  },
  "yung-deman": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "id": null,
   "name": "Yung Deman",
-  "tries": 1
+  "tries": 2
  }
 }
