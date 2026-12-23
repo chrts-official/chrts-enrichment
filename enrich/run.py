@@ -81,9 +81,7 @@ def main(argv=None):
             return True
         return n < 2 and last != today  # one more try on a later run
 
-    order = sorted(songs_by_id, key=lambda v: (not songs_by_id[v].get("current"), not songs_by_id[v].get("charted"), v not in known, v))
-    todo = [v for v in order if wanted(v)][: args.limit]
-    stats = {"catalog_songs": len(songs_by_id), "todo": len(todo), "done": 0, "spotify_matched": 0,
+    stats = {"catalog_songs": len(songs_by_id), "done": 0, "spotify_matched": 0,
              "credits_spotify": 0, "credits_youtube": 0, "lyrics_youtube": 0, "lyrics_lrclib": 0,
              "new_songs": len(set(songs_by_id) - set(known))}
 
@@ -95,8 +93,22 @@ def main(argv=None):
 
     yt_misses = 0
     with Spotify() as sp:
-        found, missing = artist_lookup.update(sp, chrts_artists, catalog.api, retry_all=args.weekly, deadline=deadline)
+        found, missing, linked = artist_lookup.update(sp, chrts_artists, catalog.api, retry_all=args.weekly, deadline=deadline)
         stats.update(artists_added_to_tracker=found, artists_not_on_spotify=missing)
+        # A song search can match an artist linked to Spotify by id even where
+        # the names differ, so songs by an artist just linked by hand get
+        # looked up again.
+        spotify_artists = load("spotify_artists.json", {})
+        artist_ids = {slug: a["id"] for slug, a in spotify_artists.items() if a.get("id")}
+        spotify_names = {slug: a["spotify_name"] for slug, a in spotify_artists.items() if a.get("spotify_name")}
+        for vid, song in songs_by_id.items():
+            if linked & set(song.get("slugs") or []) and vid not in credits:
+                checked.pop(vid, None)
+                spotify_ids.pop(vid, None)
+
+        order = sorted(songs_by_id, key=lambda v: (not songs_by_id[v].get("current"), not songs_by_id[v].get("charted"), v not in known, v))
+        todo = [v for v in order if wanted(v)][: args.limit]
+        stats["todo"] = len(todo)
 
         for i, vid in enumerate(todo, 1):
             if dt.datetime.now(dt.timezone.utc) > deadline:
@@ -113,7 +125,13 @@ def main(argv=None):
                 tid = track_id_from_url(song.get("spotifyUrl")) or spotify_ids.get(vid)
                 if not tid:
                     try:
-                        tid = sp.search_track(title, artists)
+                        slugs = song.get("slugs") or []
+                        tid = sp.search_track(
+                            title,
+                            artists,
+                            artist_ids=[artist_ids[x] for x in slugs if x in artist_ids],
+                            query_artist=next((spotify_names[x] for x in slugs if x in spotify_names), None),
+                        )
                     except Exception as e:
                         log.warning("  spotify search failed: %s", e)
                 if tid:

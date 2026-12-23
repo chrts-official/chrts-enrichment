@@ -47,4 +47,8 @@ workflow by hand from the Actions tab with "weekly" ticked.
 - `checked.json`: when each song was last looked up (misses wait for the weekly run).
 - `spotify_artists.csv`: chrts artists the Spotify tracker didn't follow yet, with
   their Spotify ids. The tracker adds them to its daily run (songs, plays, cities).
+- `spotify_artist_links.csv` (edit by hand): `slug,spotify_id` for artists the
+  search can't find, e.g. when Spotify spells the name differently. The next
+  run links them, saves Spotify's name for them, and looks up their songs again,
+  matching Spotify rows by artist id.
 - `city_coordinates.json`: positions for Spotify top cities.
