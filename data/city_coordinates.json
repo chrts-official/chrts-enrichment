@@ -35,6 +35,10 @@
   "lat": -27.469,
   "lon": 153.024
  },
+ "Brooklyn|US": {
+  "lat": 40.653,
+  "lon": -73.95
+ },
  "Budapest|HU": {
   "lat": 47.498,
   "lon": 19.04
@@ -46,6 +50,10 @@
  "Chicago|US": {
   "lat": 41.876,
   "lon": -87.624
+ },
+ "Chuncheon|KR": {
+  "lat": 37.881,
+  "lon": 127.73
  },
  "Dallas|US": {
   "lat": 32.776,
@@ -90,6 +98,10 @@
  "Hamburg|DE": {
   "lat": 53.55,
   "lon": 10.001
+ },
+ "Ho Chi Minh City|VN": {
+  "lat": 10.774,
+  "lon": 106.717
  },
  "Houston|US": {
   "lat": 29.759,
@@ -231,6 +243,10 @@
   "lat": 28.21,
   "lon": 83.991
  },
+ "Portland|US": {
+  "lat": 45.52,
+  "lon": -122.674
+ },
  "Pune|IN": {
   "lat": 18.521,
   "lon": 73.855
@@ -251,6 +267,10 @@
   "lat": 1.357,
   "lon": 103.819
  },
+ "Stuttgart|DE": {
+  "lat": 48.778,
+  "lon": 9.18
+ },
  "Surabaya|ID": {
   "lat": -7.246,
   "lon": 112.738
@@ -258,6 +278,10 @@
  "Sydney|AU": {
   "lat": -33.87,
   "lon": 151.208
+ },
+ "Taichung|TW": {
+  "lat": 24.163,
+  "lon": 120.648
  },
  "Taipei|TW": {
   "lat": 25.038,

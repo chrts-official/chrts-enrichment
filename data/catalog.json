@@ -5712,7 +5712,7 @@
    "Young Ream"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "young-ream"
@@ -14381,7 +14381,7 @@
    "Ciroi"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "ciroi"
@@ -16322,8 +16322,8 @@
   "artists": [
    "Nemey Youngin"
   ],
-  "charted": false,
-  "current": false,
+  "charted": true,
+  "current": true,
   "firstSeen": "2026-12-11",
   "slugs": [
    "nemey-youngin"
@@ -18139,7 +18139,7 @@
    "Yodda"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "sajjan-raj-vaidya",
@@ -20142,6 +20142,19 @@
   ],
   "spotifyUrl": null,
   "title": "BAA"
+ },
+ "EXp5IR24QTc": {
+  "artists": [
+   "Chakra Bam"
+  ],
+  "charted": true,
+  "current": true,
+  "firstSeen": "2026-12-25",
+  "slugs": [
+   "chakra-bam"
+  ],
+  "spotifyUrl": null,
+  "title": "Dhansara Mansara"
  },
  "EXsZeWTBuNE": {
   "artists": [
@@ -28473,6 +28486,21 @@
   "spotifyUrl": null,
   "title": "Anautho Preet Raw Jam"
  },
+ "LHJ_mVDAabE": {
+  "artists": [
+   "YABI THE G.O.A.T",
+   "SACAR aka Lil Buddha"
+  ],
+  "charted": true,
+  "current": true,
+  "firstSeen": "2026-12-25",
+  "slugs": [
+   "yabi-the-goat",
+   "sacar-aka-lil-buddha"
+  ],
+  "spotifyUrl": null,
+  "title": "Ghati Ma Ice"
+ },
  "LIDY9m_z8yk": {
   "artists": [
    "Nabin K Bhattarai"
@@ -30766,8 +30794,8 @@
   "artists": [
    "Mc Flo"
   ],
-  "charted": false,
-  "current": false,
+  "charted": true,
+  "current": true,
   "firstSeen": "2026-12-22",
   "slugs": [
    "mc-flo"
@@ -33829,7 +33857,7 @@
    "SACAR aka Lil Buddha"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "sacar-aka-lil-buddha"
@@ -35089,7 +35117,7 @@
    "Karma Band"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "karma-band"
@@ -35691,7 +35719,7 @@
    "Young Wave"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "young-wave"
@@ -37146,7 +37174,7 @@
    "Naresh MC"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "naresh-mc"
@@ -40924,6 +40952,21 @@
   "spotifyUrl": null,
   "title": "77 Drill"
  },
+ "V3LAd9AR8-0": {
+  "artists": [
+   "Jamesy",
+   "Lil Thug"
+  ],
+  "charted": true,
+  "current": true,
+  "firstSeen": "2026-12-25",
+  "slugs": [
+   "jamesy",
+   "lil-thug"
+  ],
+  "spotifyUrl": null,
+  "title": "KAKA"
+ },
  "V4FEMQIuNSM": {
   "artists": [
    "Neetesh Jung Kunwar"
@@ -42546,6 +42589,19 @@
   "spotifyUrl": null,
   "title": "Fk off"
  },
+ "WKklI8VmeWs": {
+  "artists": [
+   "Nawaj Ansari"
+  ],
+  "charted": true,
+  "current": true,
+  "firstSeen": "2026-12-25",
+  "slugs": [
+   "nawaj-ansari"
+  ],
+  "spotifyUrl": null,
+  "title": "GAJAL FREESTYLE"
+ },
  "WLZpjkvR5EQ": {
   "artists": [
    "Prabesh Kumar Shrestha"
@@ -43135,8 +43191,8 @@
   "artists": [
    "Jamesy"
   ],
-  "charted": false,
-  "current": false,
+  "charted": true,
+  "current": true,
   "firstSeen": "2026-12-11",
   "slugs": [
    "jamesy"
@@ -46877,8 +46933,8 @@
   "artists": [
    "Trishna Gurung"
   ],
-  "charted": false,
-  "current": false,
+  "charted": true,
+  "current": true,
   "firstSeen": "2026-12-11",
   "slugs": [
    "trishna-gurung"
@@ -53715,7 +53771,7 @@
    "Bibash Jk"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "bibash-jk"
@@ -58543,8 +58599,8 @@
   "artists": [
    "Rockheads"
   ],
-  "charted": false,
-  "current": false,
+  "charted": true,
+  "current": true,
   "firstSeen": "2026-12-22",
   "slugs": [
    "rockheads"
@@ -58585,7 +58641,7 @@
    "DJ Bishow"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "yabi-the-goat",
@@ -63601,7 +63657,7 @@
    "Vyoma"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "vyoma"
@@ -73978,6 +74034,19 @@
   "spotifyUrl": null,
   "title": "well i saw you"
  },
+ "uplQNQXw7XE": {
+  "artists": [
+   "Young Rden"
+  ],
+  "charted": true,
+  "current": true,
+  "firstSeen": "2026-12-25",
+  "slugs": [
+   "young-rden"
+  ],
+  "spotifyUrl": null,
+  "title": "Rden"
+ },
  "uqZj6Hr47Ts": {
   "artists": [
    "SACAR aka Lil Buddha"
@@ -74685,7 +74754,7 @@
    "Sajjan Raj Vaidya"
   ],
   "charted": true,
-  "current": true,
+  "current": false,
   "firstSeen": "2026-12-11",
   "slugs": [
    "sajjan-raj-vaidya"
@@ -76097,6 +76166,19 @@
   ],
   "spotifyUrl": null,
   "title": ""
+ },
+ "wYt59nBu4FA": {
+  "artists": [
+   "Bibash Jk"
+  ],
+  "charted": true,
+  "current": true,
+  "firstSeen": "2026-12-25",
+  "slugs": [
+   "bibash-jk"
+  ],
+  "spotifyUrl": null,
+  "title": "430 AM"
  },
  "wZFwFOaVT34": {
   "artists": [
